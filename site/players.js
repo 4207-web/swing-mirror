@@ -1,52 +1,132 @@
-// Hitters and their clips. Each clip has a left- and right-handed version:
-// the side the hitter really batted from is the original, the other is mirrored.
+// Hitters, the teams to cover, and their clips. Each clip has a left- and right-handed
+// version: the side the hitter really batted from is the original, the other is mirrored.
 // Make both with: scripts/make-web-clips.sh <source.mp4> <player-id> <clip-id> <L|R>
 //
-//   bats:  the side the hitter actually batted from ("L" or "R").
-//   clips: newest or best first; the first one loads by default.
+//   bats:   the side the hitter actually batted from ("L" or "R").
+//   teams:  up to three teams per hitter, in the order they appear on the site.
+//   clips:  newest or best first within a team.
+//     team:     one of the player's team ids.
+//     throws:   the pitcher's hand in the real game ("R" or "L").
+//     pitcher:  the pitcher's name, from the game's box score.
+//     game:     date and opponent, for checking.
+// The site shows every team x pitcher-hand combination; empty ones read "no clip yet".
 window.PLAYERS = [
-  {
-    id: "bonds",
-    name: "Barry Bonds",
-    bats: "L",
-    clips: [
-      { id: "2001-hr20", year: 2001, label: "Home run #20", src: "media/bonds/2001-hr20/" },
-      { id: "2000-hr31", year: 2000, label: "Home run #31 (slow-motion replay)", src: "media/bonds/2000-hr31/" },
-      { id: "1992", year: 1992, label: "Home run", src: "media/bonds/1992/" },
-    ],
-  },
   {
     id: "griffey",
     name: "Ken Griffey Jr.",
     bats: "L",
-    clips: [
-      { id: "2007-hr8", year: 2007, label: "Home run #8", src: "media/griffey/2007-hr8/" },
+    teams: [
+      { id: "mariners", name: "Mariners", years: "1989–99, 2009–10" },
+      { id: "reds", name: "Reds", years: "2000–08" },
+      { id: "whitesox", name: "White Sox", years: "2008" },
     ],
+    clips: [
+      { id: "2007-hr8", team: "reds", year: 2007, label: "Home run #8", pitcher: "Heath Bell", throws: "R", game: "2007-05-15 at SD", src: "media/griffey/2007-hr8/" },
+    ],
+  },
+  {
+    id: "bonds",
+    name: "Barry Bonds",
+    bats: "L",
+    teams: [
+      { id: "pirates", name: "Pirates", years: "1986–92" },
+      { id: "giants", name: "Giants", years: "1993–2007" },
+    ],
+    clips: [
+      { id: "2001-hr20", team: "giants", year: 2001, label: "Home run #20", pitcher: "Jason Marquis", throws: "R", game: "2001-05-19 at ATL", src: "media/bonds/2001-hr20/" },
+      { id: "2000-hr31", team: "giants", year: 2000, label: "Home run #31 (slow-motion replay)", pitcher: "Brian Meadows", throws: "R", game: "2000-07-19 vs SD", src: "media/bonds/2000-hr31/" },
+      { id: "1992", team: "pirates", year: 1992, label: "Home run #4", pitcher: "Terry Mulholland", throws: "L", game: "1992-04-12 at PHI", src: "media/bonds/1992/" },
+    ],
+  },
+  {
+    id: "ortiz",
+    name: "David Ortiz",
+    bats: "L",
+    teams: [
+      { id: "twins", name: "Twins", years: "1997–2002" },
+      { id: "redsox", name: "Red Sox", years: "2003–16" },
+    ],
+    clips: [],
   },
   {
     id: "harper",
     name: "Bryce Harper",
     bats: "L",
-    clips: [
-      { id: "2019-hr8", year: 2019, label: "Home run #8", src: "media/harper/2019-hr8/" },
-      { id: "2018-hr13", year: 2018, label: "Home run #13", src: "media/harper/2018-hr13/" },
+    teams: [
+      { id: "nationals", name: "Nationals", years: "2012–18" },
+      { id: "phillies", name: "Phillies", years: "2019–" },
     ],
-  },
-  {
-    id: "judge",
-    name: "Aaron Judge",
-    bats: "R",
     clips: [
-      { id: "2019-hr8", year: 2019, label: "Home run #8", src: "media/judge/2019-hr8/" },
-      { id: "2018-hr22", year: 2018, label: "Home run #22", src: "media/judge/2018-hr22/" },
+      { id: "2019-hr8", team: "phillies", year: 2019, label: "Home run #8", pitcher: "Antonio Senzatela", throws: "R", game: "2019-05-18 vs COL", src: "media/harper/2019-hr8/" },
+      { id: "2018-hr13", team: "nationals", year: 2018, label: "Home run #13", pitcher: "Zack Godley", throws: "R", game: "2018-05-13 at ARI", src: "media/harper/2018-hr13/" },
     ],
   },
   {
     id: "ramirez",
     name: "Manny Ramirez",
     bats: "R",
-    clips: [
-      { id: "2004-alds-hr1", year: 2004, label: "Playoff home run (slow motion)", src: "media/ramirez/2004-alds-hr1/" },
+    teams: [
+      { id: "indians", name: "Indians", years: "1993–2000" },
+      { id: "redsox", name: "Red Sox", years: "2001–08" },
+      { id: "dodgers", name: "Dodgers", years: "2008–10" },
     ],
+    clips: [
+      { id: "2004-alds-hr1", team: "redsox", year: 2004, label: "Playoff home run (slow motion)", pitcher: "Scot Shields", throws: "R", game: "2004-10-05 ALDS Game 1 at ANA", src: "media/ramirez/2004-alds-hr1/" },
+    ],
+  },
+  {
+    id: "henderson",
+    name: "Rickey Henderson",
+    bats: "R",
+    teams: [
+      { id: "athletics", name: "A's", years: "1979–84, 1989–95, 1998" },
+      { id: "yankees", name: "Yankees", years: "1985–89" },
+      { id: "dodgers", name: "Dodgers", years: "2003" },
+    ],
+    clips: [],
+  },
+  {
+    id: "judge",
+    name: "Aaron Judge",
+    bats: "R",
+    teams: [
+      { id: "yankees", name: "Yankees", years: "2016–" },
+    ],
+    clips: [
+      { id: "2019-hr8", team: "yankees", year: 2019, label: "Home run #8", pitcher: "Brendan McKay", throws: "L", game: "2019-07-05 at TB", src: "media/judge/2019-hr8/" },
+      { id: "2018-hr22", team: "yankees", year: 2018, label: "Home run #22", pitcher: "David Price", throws: "L", game: "2018-07-01 vs BOS", src: "media/judge/2018-hr22/" },
+    ],
+  },
+  {
+    id: "arod",
+    name: "Alex Rodriguez",
+    bats: "R",
+    teams: [
+      { id: "mariners", name: "Mariners", years: "1994–2000" },
+      { id: "rangers", name: "Rangers", years: "2001–03" },
+      { id: "yankees", name: "Yankees", years: "2004–16" },
+    ],
+    clips: [],
+  },
+  {
+    id: "sosa",
+    name: "Sammy Sosa",
+    bats: "R",
+    teams: [
+      { id: "cubs", name: "Cubs", years: "1992–2004" },
+      { id: "whitesox", name: "White Sox", years: "1989–91" },
+      { id: "rangers", name: "Rangers", years: "1989, 2007" },
+    ],
+    clips: [],
+  },
+  {
+    id: "mcgwire",
+    name: "Mark McGwire",
+    bats: "R",
+    teams: [
+      { id: "athletics", name: "A's", years: "1986–97" },
+      { id: "cardinals", name: "Cardinals", years: "1997–2001" },
+    ],
+    clips: [],
   },
 ];

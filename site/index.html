@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swing Mirror</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=202612180610">
+<link rel="stylesheet" href="style.css?v=202612180625">
 </head>
 <body>
 <main>
@@ -19,6 +19,19 @@
       <span>Player</span>
       <select id="player"></select>
     </label>
+
+    <div class="field">
+      <span>Team</span>
+      <div class="seg" role="group" aria-label="Team" id="teams"></div>
+    </div>
+
+    <div class="field">
+      <span>Pitcher</span>
+      <div class="seg" role="group" aria-label="Pitcher hand" id="hands">
+        <button type="button" data-hand="R">vs RHP <small></small></button>
+        <button type="button" data-hand="L">vs LHP <small></small></button>
+      </div>
+    </div>
 
     <label class="field">
       <span>Clip</span>
@@ -52,6 +65,7 @@
 
   <figure class="stage">
     <video id="video" muted playsinline preload="auto"></video>
+    <div id="empty" class="empty" hidden></div>
     <figcaption id="caption"></figcaption>
   </figure>
 
@@ -62,9 +76,14 @@
     <button type="button" id="restart" title="Restart (0)">Restart</button>
   </section>
 
+  <section class="coverage" aria-label="Clip coverage">
+    <h2>Clips by team and pitcher</h2>
+    <table id="coverage"></table>
+  </section>
+
   <p class="keys">Keys: <kbd>Space</kbd> play/pause · <kbd>L</kbd>/<kbd>R</kbd> side · <kbd>S</kbd> cycle speed · <kbd>,</kbd>/<kbd>.</kbd> step frame · <kbd>0</kbd> restart</p>
 </main>
-<script src="players.js?v=202612180610"></script>
-<script src="app.js?v=202612180610"></script>
+<script src="players.js?v=202612180625"></script>
+<script src="app.js?v=202612180625"></script>
 </body>
 </html>
