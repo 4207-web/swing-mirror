@@ -129,6 +129,7 @@ window.PLAYERS = [
     clips: [
       { id: "2019-hr8", team: "yankees", year: 2019, label: "Home run #8", pitcher: "Brendan McKay", throws: "L", game: "2019-07-05 at TB", src: "media/judge/2019-hr8/" },
       { id: "2018-hr22", team: "yankees", year: 2018, label: "Home run #22", pitcher: "David Price", throws: "L", game: "2018-07-01 vs BOS", src: "media/judge/2018-hr22/" },
+      { id: "2018-hr20", team: "yankees", year: 2018, label: "Home run #20", pitcher: "Vince Velasquez", throws: "R", game: "2018-06-25 at PHI", src: "media/judge/2018-hr20/" },
     ],
   },
   {
@@ -140,7 +141,16 @@ window.PLAYERS = [
       { id: "rangers", name: "Rangers", years: "2001–03" },
       { id: "yankees", name: "Yankees", years: "2004–16" },
     ],
-    clips: [],
+    gaps: {
+      "mariners:R": "Searched 2026-12-18: no head-on home run video found yet.",
+      "mariners:L": "Searched 2026-12-18: no head-on home run video found yet.",
+      "rangers:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "yankees:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+    },
+    clips: [
+      { id: "2001-hr11", team: "rangers", year: 2001, label: "Home run #11", pitcher: "Jon Garland", throws: "R", game: "2001-05-12 at CHW", src: "media/arod/2001-hr11/" },
+      { id: "2006-hr21", team: "yankees", year: 2006, label: "Home run #21", pitcher: "A.J. Burnett", throws: "R", game: "2006-07-21 at TOR", src: "media/arod/2006-hr21/" },
+    ],
   },
   {
     id: "sosa",
