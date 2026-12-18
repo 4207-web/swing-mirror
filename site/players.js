@@ -55,7 +55,12 @@ window.PLAYERS = [
       { id: "twins", name: "Twins", years: "1997–2002" },
       { id: "redsox", name: "Red Sox", years: "2003–16" },
     ],
+    gaps: {
+      "twins:L": "Searched 2026-12-18: no video of a Twins-era home run off a lefty found.",
+    },
     clips: [
+      { id: "2013-hr11", team: "redsox", year: 2013, label: "Walk-off home run #11", pitcher: "Michael Kirkman", throws: "L", game: "2013-06-06 vs TEX", src: "media/ortiz/2013-hr11/" },
+      { id: "2000-hr10", team: "twins", year: 2000, label: "Grand slam, home run #10", pitcher: "Ramón Martínez", throws: "R", game: "2000-09-07 at BOS", src: "media/ortiz/2000-hr10/" },
       { id: "2013-hr4", team: "redsox", year: 2013, label: "Home run #4", pitcher: "Yu Darvish", throws: "R", game: "2013-05-05 at TEX", src: "media/ortiz/2013-hr4/" },
     ],
   },
