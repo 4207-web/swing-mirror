@@ -35,6 +35,7 @@ window.PLAYERS = [
     bats: "R",
     clips: [
       { id: "2019-hr8", year: 2019, label: "Home run #8", src: "media/judge/2019-hr8/" },
+      { id: "2018-hr22", year: 2018, label: "Home run #22", src: "media/judge/2018-hr22/" },
     ],
   },
 ];
