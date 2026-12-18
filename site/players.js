@@ -41,4 +41,12 @@ window.PLAYERS = [
       { id: "2018-hr22", year: 2018, label: "Home run #22", src: "media/judge/2018-hr22/" },
     ],
   },
+  {
+    id: "ramirez",
+    name: "Manny Ramirez",
+    bats: "R",
+    clips: [
+      { id: "2004-alds-hr1", year: 2004, label: "Playoff home run (slow motion)", src: "media/ramirez/2004-alds-hr1/" },
+    ],
+  },
 ];
