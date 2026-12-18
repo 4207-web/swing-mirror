@@ -17,5 +17,6 @@ then go to http://localhost:8000.
 1. Put the trimmed head-on source clip in `clips/raw/`.
 2. Run `scripts/make-web-clips.sh clips/raw/<file>.mp4 <player-id> <clip-id> <L|R> [start] [end]` (L/R = the side they actually batted from).
 3. Add the player, or a new clip under an existing player, in `players.js`.
+4. Bump the `?v=` number on the script and style tags in `index.html` so browsers fetch the new files.
 
 Switch hitters (bats both sides) can later get a real clip for each side instead of a mirrored one: put a real clip of each side in the clip's folder as `left.mp4` and `right.mp4`.
