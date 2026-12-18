@@ -142,12 +142,12 @@ window.PLAYERS = [
       { id: "yankees", name: "Yankees", years: "2004–16" },
     ],
     gaps: {
-      "mariners:R": "Searched 2026-12-18: no head-on home run video found yet.",
-      "mariners:L": "Searched 2026-12-18: no head-on home run video found yet.",
       "rangers:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
       "yankees:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
     },
     clips: [
+      { id: "1996-hr34", team: "mariners", year: 1996, label: "Home run #34 (with Griffey's bat)", pitcher: "David Wells", throws: "L", game: "1996-09-01 vs BAL", src: "media/arod/1996-hr34/" },
+      { id: "1996-hr3", team: "mariners", year: 1996, label: "First career grand slam", pitcher: "Clint Sodowsky", throws: "R", game: "1996-04-18 vs DET", src: "media/arod/1996-hr3/" },
       { id: "2001-hr11", team: "rangers", year: 2001, label: "Home run #11", pitcher: "Jon Garland", throws: "R", game: "2001-05-12 at CHW", src: "media/arod/2001-hr11/" },
       { id: "2006-hr21", team: "yankees", year: 2006, label: "Home run #21", pitcher: "A.J. Burnett", throws: "R", game: "2006-07-21 at TOR", src: "media/arod/2006-hr21/" },
     ],
@@ -180,10 +180,8 @@ window.PLAYERS = [
       { id: "athletics", name: "A's", years: "1986–97" },
       { id: "cardinals", name: "Cardinals", years: "1997–2001" },
     ],
-    gaps: {
-      "cardinals:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
-    },
     clips: [
+      { id: "1999-hr39", team: "cardinals", year: 1999, label: "Home run #39", pitcher: "Bobby M. Jones", throws: "L", game: "1999-07-31 vs COL", src: "media/mcgwire/1999-hr39/" },
       { id: "1996-hr36", team: "athletics", year: 1996, label: "Home run #36", pitcher: "James Baldwin", throws: "R", game: "1996-07-24 at CHW", src: "media/mcgwire/1996-hr36/" },
       { id: "1989-hr16", team: "athletics", year: 1989, label: "100th career home run", pitcher: "Charlie Leibrandt", throws: "L", game: "1989-07-05 vs KCR", src: "media/mcgwire/1989-hr16/" },
       { id: "1998-hr13", team: "cardinals", year: 1998, label: "Home run #13", pitcher: "Rick Reed", throws: "R", game: "1998-05-08 at NYM", src: "media/mcgwire/1998-hr13/" },
