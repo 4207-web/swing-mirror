@@ -11,6 +11,8 @@ window.PLAYERS = [
     bats: "L",
     clips: [
       { id: "2001-hr20", year: 2001, label: "Home run #20", src: "media/bonds/2001-hr20/" },
+      { id: "2000-hr31", year: 2000, label: "Home run #31 (slow-motion replay)", src: "media/bonds/2000-hr31/" },
+      { id: "1992", year: 1992, label: "Home run", src: "media/bonds/1992/" },
     ],
   },
   {
@@ -26,6 +28,7 @@ window.PLAYERS = [
     name: "Bryce Harper",
     bats: "L",
     clips: [
+      { id: "2019-hr8", year: 2019, label: "Home run #8", src: "media/harper/2019-hr8/" },
       { id: "2018-hr13", year: 2018, label: "Home run #13", src: "media/harper/2018-hr13/" },
     ],
   },
