@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swing Mirror</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=202612180208">
+<link rel="stylesheet" href="style.css?v=202612181730">
 </head>
 <body>
 <main>
@@ -66,7 +66,7 @@
   <figure class="stage">
     <video id="video" muted playsinline preload="auto"></video>
     <div id="empty" class="empty" hidden></div>
-    <figcaption id="caption"></figcaption>
+    <figcaption><span id="caption"></span><span id="flag" class="flag" hidden></span></figcaption>
   </figure>
 
   <section class="transport" aria-label="Playback">
@@ -76,6 +76,17 @@
     <button type="button" id="restart" title="Restart (0)">Restart</button>
   </section>
 
+  <section class="notes" aria-label="Swing notes">
+    <article class="note" id="note-original">
+      <h2><span class="tag">Original</span> What people say about the swing</h2>
+      <div class="body" id="sentiment"></div>
+    </article>
+    <article class="note" id="note-mirrored">
+      <h2><span class="tag mirrored">Mirrored</span> Brian's analysis</h2>
+      <div class="body" id="analysis"></div>
+    </article>
+  </section>
+
   <section class="coverage" aria-label="Clip coverage">
     <h2>Clips by team and pitcher</h2>
     <table id="coverage"></table>
@@ -83,7 +94,8 @@
 
   <p class="keys">Keys: <kbd>Space</kbd> play/pause · <kbd>L</kbd>/<kbd>R</kbd> side · <kbd>S</kbd> cycle speed · <kbd>,</kbd>/<kbd>.</kbd> step frame · <kbd>0</kbd> restart</p>
 </main>
-<script src="players.js?v=202612180208"></script>
-<script src="app.js?v=202612180208"></script>
+<script src="players.js?v=202612181730"></script>
+<script src="sentiment.js?v=202612181730"></script>
+<script src="app.js?v=202612181730"></script>
 </body>
 </html>

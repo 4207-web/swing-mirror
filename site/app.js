@@ -17,6 +17,10 @@
   const loopBtn = $("#loop");
   const playBtn = $("#play");
   const caption = $("#caption");
+  const flagBox = $("#flag");
+  const sentimentBox = $("#sentiment");
+  const analysisBox = $("#analysis");
+  const REPO = "4207-web/swing-mirror";
 
   const state = { player: null, team: null, hand: "R", clip: null, side: null, rate: 1, loop: true };
 
@@ -215,7 +219,187 @@
     } else {
       caption.textContent = `${p.name} · ${teamOf(p, state.team).name} · vs ${state.hand}HP`;
     }
+    renderNotes(p);
+    renderFlag(p, c);
     applyPlayback();
+  }
+
+  // ---- Swing notes: what people say (sentiment.js) and Brian's take on the mirror (analysis/<id>.md).
+  const sentiment = window.SENTIMENT || {};
+  const analysisCache = new Map();
+  let notesFor = null;
+
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  // Tiny Markdown subset: paragraphs, "- " bullets, **bold**, *italic*. HTML comments are dropped.
+  function renderMarkdown(md, into) {
+    const text = md.replace(/<!--[\s\S]*?-->/g, "").trim();
+    into.replaceChildren();
+    if (!text) return false;
+    const inline = (line, parent) => {
+      const parts = line.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/);
+      for (const part of parts) {
+        if (/^\*\*[^*]+\*\*$/.test(part)) parent.append(el("strong", null, part.slice(2, -2)));
+        else if (/^\*[^*]+\*$/.test(part)) parent.append(el("em", null, part.slice(1, -1)));
+        else if (part) parent.append(document.createTextNode(part));
+      }
+    };
+    for (const block of text.split(/\n\s*\n/)) {
+      const lines = block.split("\n").map((l) => l.trim()).filter(Boolean);
+      if (lines.every((l) => /^[-*] /.test(l))) {
+        const ul = el("ul");
+        for (const l of lines) { const li = el("li"); inline(l.slice(2), li); ul.append(li); }
+        into.append(ul);
+      } else {
+        const para = el("p");
+        lines.forEach((l, i) => { if (i) para.append(el("br")); inline(l, para); });
+        into.append(para);
+      }
+    }
+    return true;
+  }
+
+  function renderNotes(p) {
+    const mirrored = state.side !== originalSide(p);
+    $("#note-original").classList.toggle("active", !mirrored);
+    $("#note-mirrored").classList.toggle("active", mirrored);
+    if (notesFor === p.id) return;
+    notesFor = p.id;
+
+    sentimentBox.replaceChildren();
+    const s = sentiment[p.id];
+    if (!s) {
+      sentimentBox.append(el("p", "muted", "No notes yet."));
+    } else {
+      sentimentBox.append(el("p", "summary", s.summary));
+      const ul = el("ul");
+      for (const pt of s.points) {
+        const li = el("li", null, pt.text + " ");
+        const src = s.sources[pt.source];
+        if (src) {
+          const a = el("a", "cite", `[${pt.source + 1}]`);
+          a.href = src.url; a.target = "_blank"; a.rel = "noopener"; a.title = src.label;
+          li.append(a);
+        }
+        ul.append(li);
+      }
+      sentimentBox.append(ul);
+      const ol = el("ol", "sources");
+      for (const src of s.sources) {
+        const li = el("li");
+        const a = el("a", null, src.label);
+        a.href = src.url; a.target = "_blank"; a.rel = "noopener";
+        li.append(a);
+        ol.append(li);
+      }
+      const det = el("details");
+      det.append(el("summary", null, "Sources"), ol);
+      sentimentBox.append(det);
+    }
+
+    const id = p.id;
+    const show = (md) => {
+      if (notesFor !== id) return;
+      if (!renderMarkdown(md || "", analysisBox)) {
+        analysisBox.append(el("p", "muted", `Not written yet. Brian's take on ${p.name}'s swing from the other side of the plate will go here.`));
+      }
+      if (review) {
+        const a = el("a", "edit", "Edit this analysis on GitHub");
+        a.href = `https://github.com/${REPO}/edit/main/site/analysis/${id}.md`;
+        a.target = "_blank"; a.rel = "noopener";
+        analysisBox.append(a);
+      }
+    };
+    if (analysisCache.has(id)) { show(analysisCache.get(id)); return; }
+    analysisBox.replaceChildren(el("p", "muted", "Loading…"));
+    fetch(`analysis/${id}.md?t=${Date.now()}`)
+      .then((r) => (r.ok ? r.text() : ""))
+      .catch(() => "")
+      .then((md) => { analysisCache.set(id, md); show(md); });
+  }
+
+  // ---- Review mode (Brian only): add ?review to the URL once to turn it on, ?review=0 to turn it off.
+  // Lets him flag a clip that's grainy or wrong; a flag opens a prefilled GitHub issue labelled clip-flag.
+  const review = (() => {
+    const q = new URLSearchParams(location.search);
+    if (q.has("review")) localStorage.setItem("swingMirrorReview", q.get("review") === "0" ? "0" : "1");
+    return localStorage.getItem("swingMirrorReview") === "1";
+  })();
+  const flagged = new Map(); // "player/clip" -> issue URL (or "" if only flagged locally)
+  try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem("swingMirrorFlags") || "{}"))) flagged.set(k, v); } catch {}
+  const saveFlags = () => localStorage.setItem("swingMirrorFlags", JSON.stringify(Object.fromEntries(flagged)));
+
+  function loadOpenFlags() {
+    fetch(`https://api.github.com/repos/${REPO}/issues?labels=clip-flag&state=open&per_page=100`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((issues) => {
+        if (!Array.isArray(issues)) return;
+        const open = new Map();
+        for (const i of issues) { const m = /\[([\w-]+\/[\w-]+)\]/.exec(i.title); if (m) open.set(m[1], i.html_url); }
+        // Open issues are the truth: anything closed has been fixed, so clear it.
+        flagged.clear();
+        for (const [k, v] of open) flagged.set(k, v);
+        saveFlags();
+        render();
+      })
+      .catch(() => {});
+  }
+
+  function issueUrl(p, c) {
+    const key = `${p.id}/${c.id}`;
+    const side = state.side === "L" ? "left" : "right";
+    const title = `Clip flag: ${p.name} ${c.year} ${c.label} [${key}]`;
+    const body = [
+      `**Clip:** ${p.name}, ${teamOf(p, c.team).name} ${c.year}, ${c.label}`,
+      `**Game:** ${c.game}, off ${c.pitcher} (${c.throws}HP)`,
+      `**Files:** site/${c.src}left.mp4, site/${c.src}right.mp4`,
+      `**Watching:** batting ${side}-handed (${state.side === originalSide(p) ? "original" : "mirrored"})`,
+      "",
+      "**What's wrong** (tick any, add notes):",
+      "- [ ] Too grainy / low quality",
+      "- [ ] Wrong player or wrong swing",
+      "- [ ] Not a head-on angle",
+      "- [ ] Bad trim (starts or ends in the wrong place)",
+      "- [ ] Other:",
+      "",
+      "**Notes:**",
+      "",
+    ].join("\n");
+    const q = new URLSearchParams({ labels: "clip-flag", title, body });
+    return `https://github.com/${REPO}/issues/new?${q}`;
+  }
+
+  function renderFlag(p, c) {
+    flagBox.hidden = !(review && c);
+    if (flagBox.hidden) return;
+    const key = `${p.id}/${c.id}`;
+    flagBox.replaceChildren();
+    const label = el("label");
+    const box = el("input");
+    box.type = "checkbox";
+    box.checked = flagged.has(key);
+    label.append(box, document.createTextNode(" Flag this clip"));
+    flagBox.append(label);
+    if (flagged.get(key)) {
+      const a = el("a", null, "open issue");
+      a.href = flagged.get(key); a.target = "_blank"; a.rel = "noopener";
+      flagBox.append(document.createTextNode(" · "), a);
+    }
+    box.addEventListener("change", () => {
+      if (box.checked) {
+        flagged.set(key, "");
+        window.open(issueUrl(p, c), "_blank", "noopener");
+      } else {
+        flagged.delete(key);
+      }
+      saveFlags();
+      renderFlag(p, c);
+    });
   }
 
   function setSide(side) { if (side !== state.side) { state.side = side; load({ keepTime: true }); } }
@@ -260,4 +444,5 @@
   });
 
   load();
+  if (review) loadOpenFlags();
 })();

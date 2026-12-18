@@ -20,3 +20,16 @@ then go to http://localhost:8000.
 4. Bump the `?v=` number on the script and style tags in `index.html` so browsers fetch the new files.
 
 Switch hitters (bats both sides) can later get a real clip for each side instead of a mirrored one: put a real clip of each side in the clip's folder as `left.mp4` and `right.mp4`.
+
+## Swing notes
+
+Under the video are two panels. The side that matches what you're watching is highlighted.
+
+- **Original: what people say.** Researched quotes from scouts, coaches and writers, with source links, in `sentiment.js`.
+- **Mirrored: Brian's analysis.** One file per hitter in `analysis/<player-id>.md`. Write below the comment box at the top: blank line for a new paragraph, `- ` for bullets, `**bold**`. Until there's text, the site says "Not written yet."
+
+## Flagging a clip (review mode)
+
+Open the site once with `?review` on the end of the URL (e.g. https://4207-web.github.io/swing-mirror/site/?review). The browser remembers it; `?review=0` turns it off. Review mode adds a "Flag this clip" checkbox under the video and an "Edit this analysis on GitHub" link.
+
+Ticking the box opens a prefilled GitHub issue labelled `clip-flag` with the clip's details and a checklist of what's wrong. Submit it and the flag is saved. Once the clip is fixed and the issue is closed, the box clears on its own.
