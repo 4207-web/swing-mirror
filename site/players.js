@@ -88,6 +88,10 @@ window.PLAYERS = [
       { id: "redsox", name: "Red Sox", years: "2001–08" },
       { id: "dodgers", name: "Dodgers", years: "2008–10" },
     ],
+    gaps: {
+      "indians:R": "Searched 2026-12-18: only a fan-shot video from the stands, no broadcast angle.",
+      "indians:L": "Searched 2026-12-18: no video found.",
+    },
     clips: [
       { id: "2008-hr36", team: "dodgers", year: 2008, label: "Home run #36 (low resolution)", pitcher: "Geno Espineli", throws: "L", game: "2008-09-20 vs SF", src: "media/ramirez/2008-hr36/" },
       { id: "2008-hr21", team: "dodgers", year: 2008, label: "Home run #21, first as a Dodger", pitcher: "Yusmeiro Petit", throws: "R", game: "2008-08-02 vs ARI", src: "media/ramirez/2008-hr21/" },
@@ -104,7 +108,16 @@ window.PLAYERS = [
       { id: "yankees", name: "Yankees", years: "1985–89" },
       { id: "dodgers", name: "Dodgers", years: "2003" },
     ],
-    clips: [],
+    gaps: {
+      "athletics:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "yankees:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "dodgers:L": "He hit 2 home runs for the 2003 Dodgers, both off right-handers.",
+    },
+    clips: [
+      { id: "1991-hr5", team: "athletics", year: 1991, label: "Grand slam, home run #5 (low camera)", pitcher: "Gerald Alexander", throws: "R", game: "1991-07-04 at TEX", src: "media/henderson/1991-hr5/" },
+      { id: "1989-hr1", team: "yankees", year: 1989, label: "Home run #1", pitcher: "Shawn Hillegas", throws: "R", game: "1989-04-28 vs CHW", src: "media/henderson/1989-hr1/" },
+      { id: "2003-hr2", team: "dodgers", year: 2003, label: "Final career home run", pitcher: "Woody Williams", throws: "R", game: "2003-07-20 vs STL", src: "media/henderson/2003-hr2/" },
+    ],
   },
   {
     id: "judge",
