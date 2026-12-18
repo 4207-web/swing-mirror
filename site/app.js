@@ -150,7 +150,7 @@
     for (const c of list) {
       const o = document.createElement("option");
       o.value = c.id;
-      o.textContent = `${c.year} · ${c.label}`;
+      o.textContent = `${markPrefix(p, c)}${c.year} · ${c.label}`;
       clipSel.append(o);
     }
     if (!list.length) {
@@ -324,54 +324,84 @@
   }
 
   // ---- Review mode (Brian only): add ?review to the URL once to turn it on, ?review=0 to turn it off.
-  // Lets him flag a clip that's grainy or wrong; a flag opens a prefilled GitHub issue labelled clip-flag.
+  // Two marks per clip, each saved as a prefilled GitHub issue so it works on any device:
+  //   flag:  grainy or wrong, needs fixing (label clip-flag). Closing the issue clears it.
+  //   good:  reviewed and the quality looks great (label clip-approved). Closing the issue clears it.
   const review = (() => {
     const q = new URLSearchParams(location.search);
     if (q.has("review")) localStorage.setItem("swingMirrorReview", q.get("review") === "0" ? "0" : "1");
     return localStorage.getItem("swingMirrorReview") === "1";
   })();
-  const flagged = new Map(); // "player/clip" -> issue URL (or "" if only flagged locally)
-  try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem("swingMirrorFlags") || "{}"))) flagged.set(k, v); } catch {}
-  const saveFlags = () => localStorage.setItem("swingMirrorFlags", JSON.stringify(Object.fromEntries(flagged)));
+  const MARKS = {
+    good: { label: "clip-approved", text: "Looks great", title: "Clip looks great", store: "swingMirrorGood" },
+    flag: { label: "clip-flag", text: "Flag this clip", title: "Clip flag", store: "swingMirrorFlags" },
+  };
+  const marks = {}; // kind -> Map("player/clip" -> issue URL, or "" if not confirmed on GitHub yet)
+  for (const [kind, m] of Object.entries(MARKS)) {
+    marks[kind] = new Map();
+    try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem(m.store) || "{}"))) marks[kind].set(k, v); } catch {}
+  }
+  const saveMarks = (kind) => localStorage.setItem(MARKS[kind].store, JSON.stringify(Object.fromEntries(marks[kind])));
 
-  function loadOpenFlags() {
-    fetch(`https://api.github.com/repos/${REPO}/issues?labels=clip-flag&state=open&per_page=100`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((issues) => {
-        if (!Array.isArray(issues)) return;
-        const open = new Map();
-        for (const i of issues) { const m = /\[([\w-]+\/[\w-]+)\]/.exec(i.title); if (m) open.set(m[1], i.html_url); }
-        // Open issues are the truth: anything closed has been fixed, so clear it.
-        flagged.clear();
-        for (const [k, v] of open) flagged.set(k, v);
-        saveFlags();
-        render();
-      })
-      .catch(() => {});
+  function loadOpenMarks() {
+    for (const [kind, m] of Object.entries(MARKS)) {
+      fetch(`https://api.github.com/repos/${REPO}/issues?labels=${m.label}&state=open&per_page=100&t=${Date.now()}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((issues) => {
+          if (!Array.isArray(issues)) return;
+          // Open issues are the truth: a closed issue means the mark was cleared (or the clip fixed).
+          marks[kind].clear();
+          for (const i of issues) { const x = /\[([\w-]+\/[\w-]+)\]/.exec(i.title); if (x) marks[kind].set(x[1], i.html_url); }
+          saveMarks(kind);
+          render();
+        })
+        .catch(() => {});
+    }
   }
 
-  function issueUrl(p, c) {
+  function issueUrl(kind, p, c) {
     const key = `${p.id}/${c.id}`;
     const side = state.side === "L" ? "left" : "right";
-    const title = `Clip flag: ${p.name} ${c.year} ${c.label} [${key}]`;
-    const body = [
+    const title = `${MARKS[kind].title}: ${p.name} ${c.year} ${c.label} [${key}]`;
+    const lines = [
       `**Clip:** ${p.name}, ${teamOf(p, c.team).name} ${c.year}, ${c.label}`,
       `**Game:** ${c.game}, off ${c.pitcher} (${c.throws}HP)`,
       `**Files:** site/${c.src}left.mp4, site/${c.src}right.mp4`,
       `**Watching:** batting ${side}-handed (${state.side === originalSide(p) ? "original" : "mirrored"})`,
       "",
-      "**What's wrong** (tick any, add notes):",
-      "- [ ] Too grainy / low quality",
-      "- [ ] Wrong player or wrong swing",
-      "- [ ] Not a head-on angle",
-      "- [ ] Bad trim (starts or ends in the wrong place)",
-      "- [ ] Other:",
-      "",
-      "**Notes:**",
-      "",
-    ].join("\n");
-    const q = new URLSearchParams({ labels: "clip-flag", title, body });
+    ];
+    if (kind === "flag") {
+      lines.push(
+        "**What's wrong** (tick any, add notes):",
+        "- [ ] Too grainy / low quality",
+        "- [ ] Wrong player or wrong swing",
+        "- [ ] Not a head-on angle",
+        "- [ ] Bad trim (starts or ends in the wrong place)",
+        "- [ ] Other:",
+      );
+    } else {
+      lines.push(
+        "Reviewed: the video quality looks great. Keep this clip as a model for others.",
+        "",
+        "**What I like** (optional):",
+        "- [ ] Sharp picture",
+        "- [ ] Clean head-on angle",
+        "- [ ] Good trim",
+        "- [ ] Slow-motion / easy to study",
+      );
+    }
+    lines.push("", "**Notes:**", "");
+    const q = new URLSearchParams({ labels: MARKS[kind].label, title, body: lines.join("\n") });
     return `https://github.com/${REPO}/issues/new?${q}`;
+  }
+
+  // Shown in the clip list in review mode so Brian can see what he's already reviewed.
+  function markPrefix(p, c) {
+    if (!review) return "";
+    const key = `${p.id}/${c.id}`;
+    if (marks.flag.has(key)) return "⚑ ";
+    if (marks.good.has(key)) return "✓ ";
+    return "";
   }
 
   function renderFlag(p, c) {
@@ -379,27 +409,38 @@
     if (flagBox.hidden) return;
     const key = `${p.id}/${c.id}`;
     flagBox.replaceChildren();
-    const label = el("label");
-    const box = el("input");
-    box.type = "checkbox";
-    box.checked = flagged.has(key);
-    label.append(box, document.createTextNode(" Flag this clip"));
-    flagBox.append(label);
-    if (flagged.get(key)) {
-      const a = el("a", null, "open issue");
-      a.href = flagged.get(key); a.target = "_blank"; a.rel = "noopener";
-      flagBox.append(document.createTextNode(" · "), a);
-    }
-    box.addEventListener("change", () => {
-      if (box.checked) {
-        flagged.set(key, "");
-        window.open(issueUrl(p, c), "_blank", "noopener");
-      } else {
-        flagged.delete(key);
+    for (const [kind, m] of Object.entries(MARKS)) {
+      const wrap = el("span", `mark mark-${kind}`);
+      const label = el("label");
+      const box = el("input");
+      box.type = "checkbox";
+      box.checked = marks[kind].has(key);
+      label.append(box, document.createTextNode(" " + m.text));
+      wrap.append(label);
+      const url = marks[kind].get(key);
+      if (url) {
+        const a = el("a", null, "issue");
+        a.href = url; a.target = "_blank"; a.rel = "noopener";
+        a.title = "To clear this mark, close the issue on GitHub.";
+        wrap.append(document.createTextNode(" · "), a);
       }
-      saveFlags();
-      renderFlag(p, c);
-    });
+      box.addEventListener("change", () => {
+        if (box.checked) {
+          marks[kind].set(key, "");
+          window.open(issueUrl(kind, p, c), "_blank", "noopener");
+        } else if (url) {
+          // The mark lives on GitHub; closing the issue is what clears it.
+          box.checked = true;
+          window.open(url, "_blank", "noopener");
+          return;
+        } else {
+          marks[kind].delete(key);
+        }
+        saveMarks(kind);
+        render();
+      });
+      flagBox.append(wrap);
+    }
   }
 
   function setSide(side) { if (side !== state.side) { state.side = side; load({ keepTime: true }); } }
@@ -444,5 +485,5 @@
   });
 
   load();
-  if (review) loadOpenFlags();
+  if (review) loadOpenMarks();
 })();

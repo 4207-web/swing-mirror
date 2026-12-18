@@ -32,4 +32,9 @@ Under the video are two panels. The side that matches what you're watching is hi
 
 Open the site once with `?review` on the end of the URL (e.g. https://4207-web.github.io/swing-mirror/site/?review). The browser remembers it; `?review=0` turns it off. Review mode adds a "Flag this clip" checkbox under the video and an "Edit this analysis on GitHub" link.
 
-Ticking the box opens a prefilled GitHub issue labelled `clip-flag` with the clip's details and a checklist of what's wrong. Submit it and the flag is saved. Once the clip is fixed and the issue is closed, the box clears on its own.
+Review mode shows two checkboxes under the video:
+
+- **Looks great**: you've reviewed the clip and like the quality. Opens a prefilled issue labelled `clip-approved`.
+- **Flag this clip**: grainy or wrong. Opens a prefilled issue labelled `clip-flag` with a checklist of what's wrong.
+
+Submit the issue and the mark is saved, on any device. The clip list shows ✓ for clips that look great and ⚑ for flagged ones. To clear a mark, close its issue (Claude closes flag issues after fixing the clip).
