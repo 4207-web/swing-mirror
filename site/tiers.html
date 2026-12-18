@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swing Mirror · Tier the next hitters</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=202612182240">
+<link rel="stylesheet" href="tiers.css?v=202612182240">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Tier the next hitters</h1>
+    <p class="sub">Tier 1 gets captured first. Click a tier on each row, or focus a row and press 1–5 (0 clears). Your picks save in this browser as you go. <a href="./">Back to the viewer</a></p>
+  </header>
+
+  <section class="controls tier-bar" aria-label="Tier totals and filters">
+    <div class="counts" id="counts"></div>
+    <div class="filters">
+      <label class="field"><span>Decade</span><select id="decade"><option value="">All decades</option></select></label>
+      <label class="field"><span>Show</span>
+        <select id="show">
+          <option value="all">Everyone</option>
+          <option value="untiered">Not tiered yet</option>
+          <option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option><option value="4">Tier 4</option><option value="5">Tier 5</option>
+        </select>
+      </label>
+      <label class="field"><span>Sort</span>
+        <select id="sort"><option value="list">List order</option><option value="tier">By tier</option><option value="name">Name</option></select>
+      </label>
+      <label class="check"><input type="checkbox" id="also" checked> Include “also considered”</label>
+    </div>
+    <div class="actions">
+      <button type="button" id="save" class="primary">Save tiers to the repo</button>
+      <button type="button" id="copy">Copy as text</button>
+      <span id="status" role="status"></span>
+    </div>
+  </section>
+
+  <ol class="hitters" id="list"></ol>
+  <p class="foot">Already on the site and left off this list: Griffey, Bonds, Ortiz, Harper, Ramirez, Henderson, Judge, Rodriguez, Sosa, McGwire.</p>
+</main>
+<script src="hitters.js?v=202612182240"></script>
+<script src="tiers.js?v=202612182240"></script>
+</body>
+</html>
