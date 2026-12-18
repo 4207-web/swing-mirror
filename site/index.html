@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swing Mirror</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Swing Mirror</h1>
+    <p class="sub">See a hitter's swing from the other side of the plate.</p>
+  </header>
+
+  <section class="controls" aria-label="Swing controls">
+    <label class="field">
+      <span>Player</span>
+      <select id="player"></select>
+    </label>
+
+    <div class="field">
+      <span>Bats</span>
+      <div class="seg" role="group" aria-label="Batting side">
+        <button type="button" data-side="L">Left</button>
+        <button type="button" data-side="R">Right</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <span>Speed</span>
+      <div class="seg" role="group" aria-label="Playback speed">
+        <button type="button" data-rate="0.25">0.25×</button>
+        <button type="button" data-rate="0.5">0.5×</button>
+        <button type="button" data-rate="1">1×</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <span>Loop</span>
+      <div class="seg" role="group" aria-label="Loop">
+        <button type="button" id="loop" aria-pressed="true">On</button>
+      </div>
+    </div>
+  </section>
+
+  <figure class="stage">
+    <video id="video" muted playsinline preload="auto"></video>
+    <figcaption id="caption"></figcaption>
+  </figure>
+
+  <section class="transport" aria-label="Playback">
+    <button type="button" id="back" title="Back one frame (,)">◀︎ Frame</button>
+    <button type="button" id="play" title="Play or pause (Space)">Pause</button>
+    <button type="button" id="fwd" title="Forward one frame (.)">Frame ▶︎</button>
+    <button type="button" id="restart" title="Restart (0)">Restart</button>
+  </section>
+
+  <p class="keys">Keys: <kbd>Space</kbd> play/pause · <kbd>L</kbd>/<kbd>R</kbd> side · <kbd>S</kbd> cycle speed · <kbd>,</kbd>/<kbd>.</kbd> step frame · <kbd>0</kbd> restart</p>
+</main>
+<script src="players.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
