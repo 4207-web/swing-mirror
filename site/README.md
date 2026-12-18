@@ -1,6 +1,6 @@
 # Site
 
-A plain static page (no build step). Pick a player, pick which side they bat from, and the clip plays straight away. Options: 0.25×, 0.5× or 1× speed, loop on/off, and frame-by-frame stepping.
+A plain static page (no build step). Pick a player, then one of their clips, pick which side they bat from, and the clip plays straight away. Options: 0.25×, 0.5× or 1× speed, loop on/off, and frame-by-frame stepping.
 
 ## Run it
 
@@ -15,7 +15,7 @@ then go to http://localhost:8000.
 ## Add a hitter
 
 1. Put the trimmed head-on source clip in `clips/raw/`.
-2. Run `scripts/make-web-clips.sh clips/raw/<file>.mp4 <id> <L|R>` (the side they actually batted from).
-3. Add an entry to `players.js`.
+2. Run `scripts/make-web-clips.sh clips/raw/<file>.mp4 <player-id> <clip-id> <L|R> [start] [end]` (L/R = the side they actually batted from).
+3. Add the player, or a new clip under an existing player, in `players.js`.
 
-Switch hitters (bats both sides) can later get a real clip for each side instead of a mirrored one: point `clips.L` and `clips.R` at the two real clips.
+Switch hitters (bats both sides) can later get a real clip for each side instead of a mirrored one: put a real clip of each side in the clip's folder as `left.mp4` and `right.mp4`.

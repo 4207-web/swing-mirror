@@ -1,13 +1,40 @@
-// The hitters the viewer offers. Add one entry per hitter after running
-// scripts/make-web-clips.sh, which writes media/<id>/left.mp4 and right.mp4.
-//   bats: the side the hitter actually batted from ("L", "R" or "S").
-//         That side is the original clip; the other side is the mirrored one.
+// Hitters and their clips. Each clip has a left- and right-handed version:
+// the side the hitter really batted from is the original, the other is mirrored.
+// Make both with: scripts/make-web-clips.sh <source.mp4> <player-id> <clip-id> <L|R>
+//
+//   bats:  the side the hitter actually batted from ("L" or "R").
+//   clips: newest or best first; the first one loads by default.
 window.PLAYERS = [
   {
     id: "bonds",
     name: "Barry Bonds",
-    season: "2001",
     bats: "L",
-    clips: { L: "media/bonds/left.mp4", R: "media/bonds/right.mp4" },
+    clips: [
+      { id: "2001-hr20", year: 2001, label: "Home run #20", src: "media/bonds/2001-hr20/" },
+    ],
+  },
+  {
+    id: "griffey",
+    name: "Ken Griffey Jr.",
+    bats: "L",
+    clips: [
+      { id: "2007-hr8", year: 2007, label: "Home run #8", src: "media/griffey/2007-hr8/" },
+    ],
+  },
+  {
+    id: "harper",
+    name: "Bryce Harper",
+    bats: "L",
+    clips: [
+      { id: "2018-hr13", year: 2018, label: "Home run #13", src: "media/harper/2018-hr13/" },
+    ],
+  },
+  {
+    id: "judge",
+    name: "Aaron Judge",
+    bats: "R",
+    clips: [
+      { id: "2019-hr8", year: 2019, label: "Home run #8", src: "media/judge/2019-hr8/" },
+    ],
   },
 ];
