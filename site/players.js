@@ -73,6 +73,8 @@ window.PLAYERS = [
       { id: "phillies", name: "Phillies", years: "2019–" },
     ],
     clips: [
+      { id: "2019-hr33", team: "phillies", year: 2019, label: "Home run #33", pitcher: "Óliver Pérez", throws: "L", game: "2019-09-21 at CLE", src: "media/harper/2019-hr33/" },
+      { id: "2018-hr19", team: "nationals", year: 2018, label: "Home run #19", pitcher: "Ty Blach", throws: "L", game: "2018-06-09 vs SF", src: "media/harper/2018-hr19/" },
       { id: "2019-hr8", team: "phillies", year: 2019, label: "Home run #8", pitcher: "Antonio Senzatela", throws: "R", game: "2019-05-18 vs COL", src: "media/harper/2019-hr8/" },
       { id: "2018-hr13", team: "nationals", year: 2018, label: "Home run #13", pitcher: "Zack Godley", throws: "R", game: "2018-05-13 at ARI", src: "media/harper/2018-hr13/" },
     ],
