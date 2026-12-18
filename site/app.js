@@ -150,7 +150,7 @@
     for (const c of list) {
       const o = document.createElement("option");
       o.value = c.id;
-      o.textContent = `${markPrefix(p, c)}${c.year} · ${c.label}`;
+      o.textContent = `${markPrefix(p, c)}${c.year} · ${c.label}${markSuffix(p, c)}`;
       clipSel.append(o);
     }
     if (!list.length) {
@@ -336,10 +336,27 @@
     good: { label: "clip-approved", text: "Looks great", title: "Clip looks great", store: "swingMirrorGood" },
     flag: { label: "clip-flag", text: "Flag this clip", title: "Clip flag", store: "swingMirrorFlags" },
   };
-  const marks = {}; // kind -> Map("player/clip" -> issue URL, or "" if not confirmed on GitHub yet)
+  // Ratings for clips that look great. They live as checkboxes in the clip-approved issue body,
+  // so Brian can change them by ticking a box on GitHub.
+  const RATINGS = {
+    quality: { name: "Quality", options: [["good", "Good"], ["hd", "HD clear"]] },
+    motion: { name: "Smoothness", options: [["smooth", "Smooth"], ["choppy", "A bit choppy"]] },
+  };
+  const ticked = (body, text) => new RegExp(`^\\s*[-*]\\s*\\[\\s*x\\s*\\]\\s*${text}\\s*$`, "im").test(body || "");
+  function parseRatings(body) {
+    const r = {};
+    for (const [field, def] of Object.entries(RATINGS)) {
+      // If more than one box is ticked, the last option (the stronger one for quality) wins.
+      for (const [value, text] of def.options) if (ticked(body, text)) r[field] = value;
+    }
+    return r;
+  }
+  let pickFor = null;
+  const pick = { quality: null, motion: null }; // choices made on the site before submitting a new mark
+  const marks = {}; // kind -> Map("player/clip" -> { url, quality, motion }); url "" = not confirmed on GitHub yet
   for (const [kind, m] of Object.entries(MARKS)) {
     marks[kind] = new Map();
-    try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem(m.store) || "{}"))) marks[kind].set(k, v); } catch {}
+    try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem(m.store) || "{}"))) marks[kind].set(k, typeof v === "string" ? { url: v } : v); } catch {}
   }
   const saveMarks = (kind) => localStorage.setItem(MARKS[kind].store, JSON.stringify(Object.fromEntries(marks[kind])));
 
@@ -351,7 +368,7 @@
           if (!Array.isArray(issues)) return;
           // Open issues are the truth: a closed issue means the mark was cleared (or the clip fixed).
           marks[kind].clear();
-          for (const i of issues) { const x = /\[([\w-]+\/[\w-]+)\]/.exec(i.title); if (x) marks[kind].set(x[1], i.html_url); }
+          for (const i of issues) { const x = /\[([\w-]+\/[\w-]+)\]/.exec(i.title); if (x) marks[kind].set(x[1], { url: i.html_url, ...parseRatings(i.body) }); }
           saveMarks(kind);
           render();
         })
@@ -383,6 +400,8 @@
       lines.push(
         "Reviewed: the video quality looks great. Keep this clip as a model for others.",
         "",
+        ...ratingLines(pick),
+        "",
         "**What I like** (optional):",
         "- [ ] Sharp picture",
         "- [ ] Clean head-on angle",
@@ -395,6 +414,18 @@
     return `https://github.com/${REPO}/issues/new?${q}`;
   }
 
+  // The rating checklist that goes in a clip-approved issue. Tick boxes on GitHub to change it.
+  function ratingLines(chosen) {
+    const out = [];
+    for (const [field, def] of Object.entries(RATINGS)) {
+      if (out.length) out.push("");
+      out.push(`**${def.name}** (tick one):`);
+      for (const [value, text] of def.options) out.push(`- [${chosen[field] === value ? "x" : " "}] ${text}`);
+    }
+    return out;
+  }
+  const ratingText = (field, value) => (RATINGS[field].options.find(([v]) => v === value) || [])[1];
+
   // Shown in the clip list in review mode so Brian can see what he's already reviewed.
   function markPrefix(p, c) {
     if (!review) return "";
@@ -403,11 +434,19 @@
     if (marks.good.has(key)) return "✓ ";
     return "";
   }
+  function markSuffix(p, c) {
+    if (!review) return "";
+    const g = marks.good.get(`${p.id}/${c.id}`);
+    if (!g) return "";
+    const parts = ["quality", "motion"].map((f) => g[f] && ratingText(f, g[f])).filter(Boolean);
+    return parts.length ? ` (${parts.join(", ")})` : "";
+  }
 
   function renderFlag(p, c) {
     flagBox.hidden = !(review && c);
     if (flagBox.hidden) return;
     const key = `${p.id}/${c.id}`;
+    if (key !== pickFor) { pick.quality = pick.motion = null; pickFor = key; }
     flagBox.replaceChildren();
     for (const [kind, m] of Object.entries(MARKS)) {
       const wrap = el("span", `mark mark-${kind}`);
@@ -417,7 +456,7 @@
       box.checked = marks[kind].has(key);
       label.append(box, document.createTextNode(" " + m.text));
       wrap.append(label);
-      const url = marks[kind].get(key);
+      const url = (marks[kind].get(key) || {}).url;
       if (url) {
         const a = el("a", null, "issue");
         a.href = url; a.target = "_blank"; a.rel = "noopener";
@@ -426,7 +465,7 @@
       }
       box.addEventListener("change", () => {
         if (box.checked) {
-          marks[kind].set(key, "");
+          marks[kind].set(key, kind === "good" ? { url: "", ...pick } : { url: "" });
           window.open(issueUrl(kind, p, c), "_blank", "noopener");
         } else if (url) {
           // The mark lives on GitHub; closing the issue is what clears it.
@@ -441,6 +480,38 @@
       });
       flagBox.append(wrap);
     }
+    renderRatings(key);
+  }
+
+  // Quality and smoothness buttons. Before the clip is marked, they preset the boxes in the new issue.
+  // After, they show what the issue says; clicking one opens the issue so the box can be ticked there.
+  function renderRatings(key) {
+    const g = marks.good.get(key);
+    const row = el("span", "ratings");
+    for (const [field, def] of Object.entries(RATINGS)) {
+      const seg = el("span", "seg mini");
+      seg.setAttribute("role", "group");
+      seg.setAttribute("aria-label", def.name);
+      const current = g ? g[field] : pick[field];
+      for (const [value, text] of def.options) {
+        const b = el("button", null, text);
+        b.type = "button";
+        b.setAttribute("aria-pressed", String(current === value));
+        if (g && g.url) b.title = "Saved on GitHub. Click to open the issue and tick a different box.";
+        else if (g) b.title = "Submit the issue on GitHub to save this.";
+        else b.title = "Pick before ticking Looks great.";
+        b.addEventListener("click", () => {
+          if (g && g.url) { window.open(g.url, "_blank", "noopener"); return; }
+          if (g) return;
+          pick[field] = pick[field] === value ? null : value;
+          renderRatings(key);
+        });
+        seg.append(b);
+      }
+      row.append(seg);
+    }
+    const old = flagBox.querySelector(".ratings");
+    if (old) old.replaceWith(row); else flagBox.prepend(row);
   }
 
   function setSide(side) { if (side !== state.side) { state.side = side; load({ keepTime: true }); } }

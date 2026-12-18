@@ -37,4 +37,6 @@ Review mode shows two checkboxes under the video:
 - **Looks great**: you've reviewed the clip and like the quality. Opens a prefilled issue labelled `clip-approved`.
 - **Flag this clip**: grainy or wrong. Opens a prefilled issue labelled `clip-flag` with a checklist of what's wrong.
 
-Submit the issue and the mark is saved, on any device. The clip list shows ✓ for clips that look great and ⚑ for flagged ones. To clear a mark, close its issue (Claude closes flag issues after fixing the clip).
+Next to them are two ratings for clips that look great: **Quality** (Good / HD clear) and **Smoothness** (Smooth / A bit choppy). Pick them before ticking Looks great and they're pre-ticked in the new issue. To change a rating later, tick a different box in the issue on GitHub (clicking a rating on the site opens the issue).
+
+Submit the issue and the mark is saved, on any device. The clip list shows ✓ for clips that look great (with their ratings) and ⚑ for flagged ones. To clear a mark, close its issue (Claude closes flag issues after fixing the clip).
