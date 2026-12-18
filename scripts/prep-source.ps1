@@ -8,8 +8,9 @@ New-Item -ItemType Directory -Force $raw | Out-Null
 $raw = (Resolve-Path $raw).Path
 $out = Join-Path $raw "$Name`_$Id.mp4"
 if (-not (Test-Path $out)) {
-  & yt-dlp -q --no-warnings --no-playlist -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b" --merge-output-format mp4 -o $out "https://www.youtube.com/watch?v=$Id"
+  & yt-dlp -q --no-warnings --no-playlist --match-filter "duration<600" -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b" --merge-output-format mp4 -o $out "https://www.youtube.com/watch?v=$Id"
 }
+if (-not (Test-Path $out)) { "SKIPPED $Id (missing or longer than 10 minutes)"; return }
 if (-not $Sheet) { $Sheet = [IO.Path]::ChangeExtension($out, '.sheet.jpg') }
 $dur = [double](& ffprobe -v error -show_entries format=duration -of csv=p=0 $out)
 $rows = [math]::Max(1, [math]::Ceiling([math]::Min($dur, 120) / 8))

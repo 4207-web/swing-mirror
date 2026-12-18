@@ -53,7 +53,9 @@ window.PLAYERS = [
       { id: "twins", name: "Twins", years: "1997–2002" },
       { id: "redsox", name: "Red Sox", years: "2003–16" },
     ],
-    clips: [],
+    clips: [
+      { id: "2013-hr4", team: "redsox", year: 2013, label: "Home run #4", pitcher: "Yu Darvish", throws: "R", game: "2013-05-05 at TEX", src: "media/ortiz/2013-hr4/" },
+    ],
   },
   {
     id: "harper",
