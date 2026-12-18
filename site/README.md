@@ -30,7 +30,7 @@ Under the video are two panels. The side that matches what you're watching is hi
 
 ## Flagging a clip (review mode)
 
-Open the site once with `?review` on the end of the URL (e.g. https://4207-web.github.io/swing-mirror/site/?review). The browser remembers it; `?review=0` turns it off. Review mode adds a "Flag this clip" checkbox under the video and an "Edit this analysis on GitHub" link.
+Open the site once with `?review` on the end of the URL (e.g. https://swingmirror.blog/site/?review). The browser remembers it; `?review=0` turns it off. Review mode adds a "Flag this clip" checkbox under the video and an "Edit this analysis on GitHub" link.
 
 Review mode shows two checkboxes under the video:
 
