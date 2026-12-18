@@ -2,7 +2,7 @@
 
 Mirrored baseball swings: what famous hitters look like batting from the other side of the plate, from the head-on (center-field camera) angle.
 
-**Private repo.** Footage here is unlicensed and used only for internal viability tests. Do not make this repo public until clips are replaced with licensed or openly licensed footage.
+**Note:** footage here is unlicensed and used only for viability tests. The repo is public so GitHub Pages can serve the viewer; replace clips with licensed or openly licensed footage before sharing widely.
 
 ## Layout
 
@@ -20,3 +20,7 @@ Mirrored baseball swings: what famous hitters look like batting from the other s
 ## Video files
 
 Videos are committed directly (no Git LFS). GitHub rejects files over 100 MB and warns over 50 MB, so keep clips short: a trimmed swing at 720p is 1 to 3 MB. Run new clips through `scripts/make-web-clips.sh`, which also re-encodes them for fast browser playback.
+
+## Web page
+
+GitHub Pages serves the repo root from `main`; the root `index.html` forwards to `site/`.
