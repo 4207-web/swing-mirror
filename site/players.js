@@ -20,7 +20,14 @@ window.PLAYERS = [
       { id: "reds", name: "Reds", years: "2000–08" },
       { id: "whitesox", name: "White Sox", years: "2008" },
     ],
+    gaps: {
+      "reds:L": "Searched 2026-12-18: only fan-shot video vs lefties, no center-field broadcast angle.",
+      "whitesox:L": "Searched 2026-12-18: none found (only a short 2008 stint).",
+    },
     clips: [
+      { id: "2009-hr11", team: "mariners", year: 2009, label: "Home run #11", pitcher: "Tommy Hunter", throws: "R", game: "2009-08-01 at TEX", src: "media/griffey/2009-hr11/" },
+      { id: "2009-hr10", team: "mariners", year: 2009, label: "Home run #10", pitcher: "Andy Pettitte", throws: "L", game: "2009-07-01 at NYY", src: "media/griffey/2009-hr10/" },
+      { id: "2008-hr18", team: "whitesox", year: 2008, label: "Home run #18", pitcher: "Nick Blackburn", throws: "R", game: "2008-09-24 at MIN", src: "media/griffey/2008-hr18/" },
       { id: "2007-hr8", team: "reds", year: 2007, label: "Home run #8", pitcher: "Heath Bell", throws: "R", game: "2007-05-15 at SD", src: "media/griffey/2007-hr8/" },
     ],
   },
