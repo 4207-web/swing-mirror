@@ -161,7 +161,16 @@ window.PLAYERS = [
       { id: "whitesox", name: "White Sox", years: "1989–91" },
       { id: "rangers", name: "Rangers", years: "1989, 2007" },
     ],
-    clips: [],
+    gaps: {
+      "cubs:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "whitesox:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "rangers:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+    },
+    clips: [
+      { id: "2001-hr14", team: "cubs", year: 2001, label: "400th career home run", pitcher: "Shane Reynolds", throws: "R", game: "2001-05-16 vs HOU", src: "media/sosa/2001-hr14/" },
+      { id: "1990-hr14", team: "whitesox", year: 1990, label: "Home run #14", pitcher: "Mike Moore", throws: "R", game: "1990-09-18 at OAK", src: "media/sosa/1990-hr14/" },
+      { id: "1989-hr1", team: "rangers", year: 1989, label: "First career home run", pitcher: "Roger Clemens", throws: "R", game: "1989-06-21 at BOS", src: "media/sosa/1989-hr1/" },
+    ],
   },
   {
     id: "mcgwire",
@@ -171,6 +180,13 @@ window.PLAYERS = [
       { id: "athletics", name: "A's", years: "1986–97" },
       { id: "cardinals", name: "Cardinals", years: "1997–2001" },
     ],
-    clips: [],
+    gaps: {
+      "cardinals:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+    },
+    clips: [
+      { id: "1996-hr36", team: "athletics", year: 1996, label: "Home run #36", pitcher: "James Baldwin", throws: "R", game: "1996-07-24 at CHW", src: "media/mcgwire/1996-hr36/" },
+      { id: "1989-hr16", team: "athletics", year: 1989, label: "100th career home run", pitcher: "Charlie Leibrandt", throws: "L", game: "1989-07-05 vs KCR", src: "media/mcgwire/1989-hr16/" },
+      { id: "1998-hr13", team: "cardinals", year: 1998, label: "Home run #13", pitcher: "Rick Reed", throws: "R", game: "1998-05-08 at NYM", src: "media/mcgwire/1998-hr13/" },
+    ],
   },
 ];
