@@ -142,13 +142,13 @@ window.PLAYERS = [
       { id: "yankees", name: "Yankees", years: "2004–16" },
     ],
     gaps: {
+      "mariners:L": "2026-12-18: the only clip found was grainy and badly trimmed; no better video found.",
       "rangers:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
-      "yankees:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
     },
     clips: [
-      { id: "1996-hr34", team: "mariners", year: 1996, label: "Home run #34 (with Griffey's bat)", pitcher: "David Wells", throws: "L", game: "1996-09-01 vs BAL", src: "media/arod/1996-hr34/" },
-      { id: "1996-hr3", team: "mariners", year: 1996, label: "First career grand slam", pitcher: "Clint Sodowsky", throws: "R", game: "1996-04-18 vs DET", src: "media/arod/1996-hr3/" },
-      { id: "2001-hr11", team: "rangers", year: 2001, label: "Home run #11", pitcher: "Jon Garland", throws: "R", game: "2001-05-12 at CHW", src: "media/arod/2001-hr11/" },
+      { id: "1996-hr17", team: "mariners", year: 1996, label: "Grand slam, home run #17", pitcher: "Kevin Gross", throws: "R", game: "1996-07-06 at TEX", src: "media/arod/1996-hr17/" },
+      { id: "2003-hr25", team: "rangers", year: 2003, label: "Walk-off grand slam", pitcher: "Todd Jones", throws: "R", game: "2003-07-31 vs BOS", src: "media/arod/2003-hr25/" },
+      { id: "2015-hr24", team: "yankees", year: 2015, label: "Home run #24, on his 40th birthday", pitcher: "Matt Harrison", throws: "L", game: "2015-07-27 at TEX", src: "media/arod/2015-hr24/" },
       { id: "2006-hr21", team: "yankees", year: 2006, label: "Home run #21", pitcher: "A.J. Burnett", throws: "R", game: "2006-07-21 at TOR", src: "media/arod/2006-hr21/" },
     ],
   },

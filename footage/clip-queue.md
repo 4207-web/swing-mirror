@@ -39,12 +39,12 @@ Done 39, to do 0, none found 15.
 | Rickey Henderson | Dodgers | LHP | none-found | He hit 2 home runs for the 2003 Dodgers, both off right-handers. |
 | Aaron Judge | Yankees | RHP | done | judge/2018-hr20 (Vince Velasquez) |
 | Aaron Judge | Yankees | LHP | done | judge/2025-hr48 (Garrett Crochet), judge/2021-hr13 (Robbie Ray) |
-| Alex Rodriguez | Mariners | RHP | done | arod/1996-hr3 (Clint Sodowsky) |
-| Alex Rodriguez | Mariners | LHP | done | arod/1996-hr34 (David Wells) |
-| Alex Rodriguez | Rangers | RHP | done | arod/2001-hr11 (Jon Garland) |
+| Alex Rodriguez | Mariners | RHP | done | arod/1996-hr17 (Kevin Gross) |
+| Alex Rodriguez | Mariners | LHP | none-found | 2026-12-18: the only clip found was grainy and badly trimmed; no better video found. |
+| Alex Rodriguez | Rangers | RHP | done | arod/2003-hr25 (Todd Jones) |
 | Alex Rodriguez | Rangers | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
 | Alex Rodriguez | Yankees | RHP | done | arod/2006-hr21 (A.J. Burnett) |
-| Alex Rodriguez | Yankees | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
+| Alex Rodriguez | Yankees | LHP | done | arod/2015-hr24 (Matt Harrison) |
 | Sammy Sosa | Cubs | RHP | done | sosa/2001-hr14 (Shane Reynolds) |
 | Sammy Sosa | Cubs | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
 | Sammy Sosa | White Sox | RHP | done | sosa/1990-hr14 (Mike Moore) |
