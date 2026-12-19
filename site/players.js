@@ -839,4 +839,17 @@ window.PLAYERS = [
       { id: "2013-hr15", team: "pirates", year: 2013, label: "Two-run home run to left", pitcher: "Tyler Lyons", throws: "L", game: "2013-07-30 vs STL", src: "media/mccutchen/2013-hr15/" },
     ],
   },
+  {
+    id: "gunnar",
+    name: "Gunnar Henderson",
+    bats: "L",
+    teams: [
+      { id: "orioles", name: "Orioles", years: "2022–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr1", team: "orioles", year: 2026, label: "First home run of 2026", pitcher: "Jack Leiter", throws: "R", game: "2026-03-30 vs TEX", src: "media/gunnar/2026-hr1/" },
+      { id: "2026-hr4", team: "orioles", year: 2026, label: "Go-ahead home run", pitcher: "Chris Murphy", throws: "L", game: "2026-04-07 at CHW", src: "media/gunnar/2026-hr4/" },
+    ],
+  },
 ];
