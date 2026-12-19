@@ -920,4 +920,18 @@ window.PLAYERS = [
       { id: "2014-hr10", team: "bluejays", year: 2014, label: "Second homer of the game, to left", pitcher: "Félix Doubront", throws: "L", game: "2014-05-20 at BOS", src: "media/encarnacion/2014-hr10/" },
     ],
   },
+  {
+    id: "mattingly",
+    name: "Don Mattingly",
+    bats: "L",
+    teams: [
+      { id: "yankees", name: "Yankees", years: "1982–95" },
+    ],
+    gaps: {
+      "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1987-hr17", team: "yankees", year: 1987, label: "Homers in his 7th straight game (SD video)", pitcher: "Paul Kilgus", throws: "L", game: "1987-07-17 at TEX", src: "media/mattingly/1987-hr17/" },
+    ],
+  },
 ];

@@ -365,7 +365,7 @@ window.HITTERS = [
   ],
   "why": "1985 MVP; batting champ in 1984",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "robin-yount",
