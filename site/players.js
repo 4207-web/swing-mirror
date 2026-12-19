@@ -934,4 +934,31 @@ window.PLAYERS = [
       { id: "1987-hr17", team: "yankees", year: 1987, label: "Homers in his 7th straight game (SD video)", pitcher: "Paul Kilgus", throws: "L", game: "1987-07-17 at TEX", src: "media/mattingly/1987-hr17/" },
     ],
   },
+  {
+    id: "murphy",
+    name: "Dale Murphy",
+    bats: "R",
+    teams: [
+      { id: "braves", name: "Braves", years: "1976–90" },
+    ],
+    gaps: {
+      "braves:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1987-hr34", team: "braves", year: 1987, label: "300th career home run (SD video)", pitcher: "Brian Fisher", throws: "R", game: "1987-08-21 vs PIT", src: "media/murphy/1987-hr34/" },
+    ],
+  },
+  {
+    id: "yount",
+    name: "Robin Yount",
+    bats: "R",
+    teams: [
+      { id: "brewers", name: "Brewers", years: "1974–93" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "1991-hr10", team: "brewers", year: 1991, label: "Walk-off home run off Eckersley (SD video)", pitcher: "Dennis Eckersley", throws: "R", game: "1991-09-03 vs OAK", src: "media/yount/1991-hr10/" },
+      { id: "1992-hr8", team: "brewers", year: 1992, label: "Home run at Fenway (SD video)", pitcher: "Frank Viola", throws: "L", game: "1992-09-15 at BOS", src: "media/yount/1992-hr8/" },
+    ],
+  },
 ];

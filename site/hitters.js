@@ -354,7 +354,7 @@ window.HITTERS = [
   ],
   "why": "Back-to-back MVPs (1982, 1983)",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "don-mattingly",
@@ -376,7 +376,7 @@ window.HITTERS = [
   ],
   "why": "Two MVPs at two positions (1982 SS, 1989 CF)",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "cal-ripken-jr",
