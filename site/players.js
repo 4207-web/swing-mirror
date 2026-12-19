@@ -521,4 +521,24 @@ window.PLAYERS = [
       { id: "2015-hr12", team: "astros", year: 2015, label: "Solo home run off Cole Hamels", pitcher: "Cole Hamels", throws: "L", game: "2015-09-14 at TEX", src: "media/altuve/2015-hr12/" },
     ],
   },
+  {
+    id: "jgonzalez",
+    name: "Juan González",
+    bats: "R",
+    teams: [
+      { id: "rangers", name: "Rangers", years: "1989–99, 2002–03" },
+      { id: "indians", name: "Indians", years: "2001" },
+      { id: "tigers", name: "Tigers", years: "2000" },
+    ],
+    gaps: {
+      "rangers:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "indians:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "indians:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "tigers:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "tigers:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1998-hr42", team: "rangers", year: 1998, label: "Two-run home run, passes 150 RBI (SD video)", pitcher: "Bryan Rekar", throws: "R", game: "1998-09-13 at TBD", src: "media/jgonzalez/1998-hr42/" },
+    ],
+  },
 ];
