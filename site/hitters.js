@@ -465,7 +465,7 @@ window.HITTERS = [
   ],
   "why": "Back-to-back MVPs (1993, 1994); seven straight .300/20/100/100 seasons",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "mark-mcgwire",
@@ -498,7 +498,7 @@ window.HITTERS = [
   ],
   "why": "Best-hitting catcher of his era",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "edgar-martinez",
@@ -588,7 +588,7 @@ window.HITTERS = [
   ],
   "why": "Three MVPs; hit .300 with 30 HR and 100 RBIs every year 2001 to 2010",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "alex-rodriguez",

@@ -255,4 +255,64 @@ window.PLAYERS = [
       { id: "2021-hr25", team: "nationals", year: 2021, label: "Home run #25", pitcher: "Rich Hill", throws: "L", game: "2021-06-29 vs TBR", src: "media/schwarber/2021-hr25/" },
     ],
   },
+  {
+    id: "thomas",
+    name: "Frank Thomas",
+    bats: "R",
+    teams: [
+      { id: "whitesox", name: "White Sox", years: "1990–2005" },
+      { id: "athletics", name: "Athletics", years: "2006, 2008" },
+      { id: "bluejays", name: "Blue Jays", years: "2007–08" },
+    ],
+    gaps: {
+      "bluejays:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2003-hr24", team: "whitesox", year: 2003, label: "400th career home run", pitcher: "Jorge Sosa", throws: "R", game: "2003-07-25 vs TBD", src: "media/thomas/2003-hr24/" },
+      { id: "1996-hr1", team: "whitesox", year: 1996, label: "Opening Day home run (broadcast copy)", pitcher: "Randy Johnson", throws: "L", game: "1996-03-31 at SEA", src: "media/thomas/1996-hr1/" },
+      { id: "2006-hr36", team: "athletics", year: 2006, label: "Home run #36", pitcher: "Carlos Silva", throws: "R", game: "2006-09-11 at MIN", src: "media/thomas/2006-hr36/" },
+      { id: "2006-hr1", team: "athletics", year: 2006, label: "Opening Day home run (short clip)", pitcher: "Randy Johnson", throws: "L", game: "2006-04-03 vs NYY", src: "media/thomas/2006-hr1/" },
+      { id: "2007-hr13", team: "bluejays", year: 2007, label: "500th career home run", pitcher: "Carlos Silva", throws: "R", game: "2007-06-28 at MIN", src: "media/thomas/2007-hr13/" },
+    ],
+  },
+  {
+    id: "piazza",
+    name: "Mike Piazza",
+    bats: "R",
+    teams: [
+      { id: "mets", name: "Mets", years: "1998–2005" },
+      { id: "dodgers", name: "Dodgers", years: "1992–98" },
+      { id: "padres", name: "Padres", years: "2006" },
+    ],
+    gaps: {
+      "dodgers:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "padres:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2005-hr19", team: "mets", year: 2005, label: "Last home run as a Met (short clip)", pitcher: "Sun-Woo Kim", throws: "R", game: "2005-09-29 vs COL", src: "media/piazza/2005-hr19/" },
+      { id: "1998-hr32", team: "mets", year: 1998, label: "Go-ahead three-run home run", pitcher: "Billy Wagner", throws: "L", game: "1998-09-16 at HOU", src: "media/piazza/1998-hr32/" },
+      { id: "1997-hr38", team: "dodgers", year: 1997, label: "496-foot home run #38", pitcher: "Darren Holmes", throws: "R", game: "1997-09-26 at COL", src: "media/piazza/1997-hr38/" },
+      { id: "2006-hr3", team: "padres", year: 2006, label: "400th career home run", pitcher: "José Valverde", throws: "R", game: "2006-04-26 vs ARI", src: "media/piazza/2006-hr3/" },
+    ],
+  },
+  {
+    id: "pujols",
+    name: "Albert Pujols",
+    bats: "R",
+    teams: [
+      { id: "cardinals", name: "Cardinals", years: "2001–11, 2022" },
+      { id: "angels", name: "Angels", years: "2012–21" },
+      { id: "dodgers", name: "Dodgers", years: "2021" },
+    ],
+    gaps: {
+      "dodgers:R": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2011-hr13", team: "cardinals", year: 2011, label: "Walk-off home run in the 10th", pitcher: "Rodrigo López", throws: "R", game: "2011-06-05 vs CHC", src: "media/pujols/2011-hr13/" },
+      { id: "2002-hr8", team: "cardinals", year: 2002, label: "Two-run home run", pitcher: "Jimmy Anderson", throws: "L", game: "2002-05-25 at PIT", src: "media/pujols/2002-hr8/" },
+      { id: "2017-hr22", team: "angels", year: 2017, label: "613th career home run (short clip)", pitcher: "Chris Devenski", throws: "R", game: "2017-09-14 vs HOU", src: "media/pujols/2017-hr22/" },
+      { id: "2015-hr6", team: "angels", year: 2015, label: "Home run #6", pitcher: "Wei-Yin Chen", throws: "L", game: "2015-05-15 at BAL", src: "media/pujols/2015-hr6/" },
+      { id: "2021-hr14", team: "dodgers", year: 2021, label: "676th career home run", pitcher: "Reid Detmers", throws: "L", game: "2021-08-08 vs LAA", src: "media/pujols/2021-hr14/" },
+    ],
+  },
 ];
