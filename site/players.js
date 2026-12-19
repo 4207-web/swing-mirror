@@ -91,12 +91,12 @@ window.PLAYERS = [
     gaps: {
       "indians:R": "Searched 2026-12-18: only a fan-shot video from the stands, no broadcast angle.",
       "indians:L": "Searched 2026-12-18: no video found.",
+      "dodgers:L": "2026-12-18: the only clip found was too low resolution; no better video found.",
     },
     clips: [
-      { id: "2008-hr36", team: "dodgers", year: 2008, label: "Home run #36 (low resolution)", pitcher: "Geno Espineli", throws: "L", game: "2008-09-20 vs SF", src: "media/ramirez/2008-hr36/" },
       { id: "2008-hr21", team: "dodgers", year: 2008, label: "Home run #21, first as a Dodger", pitcher: "Yusmeiro Petit", throws: "R", game: "2008-08-02 vs ARI", src: "media/ramirez/2008-hr21/" },
-      { id: "2003-hr20", team: "redsox", year: 2003, label: "Home run #20", pitcher: "David Wells", throws: "L", game: "2003-07-04 at NYY", src: "media/ramirez/2003-hr20/" },
-      { id: "2004-alds-hr1", team: "redsox", year: 2004, label: "Playoff home run (slow motion)", pitcher: "Scot Shields", throws: "R", game: "2004-10-05 ALDS Game 1 at ANA", src: "media/ramirez/2004-alds-hr1/" },
+      { id: "2003-hr20", team: "redsox", year: 2003, label: "Home run #20 (broadcast copy)", pitcher: "David Wells", throws: "L", game: "2003-07-04 at NYY", src: "media/ramirez/2003-hr20/" },
+      { id: "2001-hr18", team: "redsox", year: 2001, label: "Home run #18 (short clip)", pitcher: "Chris Carpenter", throws: "R", game: "2001-06-03 at TOR", src: "media/ramirez/2001-hr18/" },
     ],
   },
   {
