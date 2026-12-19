@@ -198,13 +198,13 @@ window.PLAYERS = [
     ],
     gaps: {
       "marlins:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
+      "yankees:L": "2026-12-18: the only clip found was too short and grainy; no better video found.",
     },
     clips: [
       { id: "1997-hr17", team: "marlins", year: 1997, label: "First career walk-off home run", pitcher: "Shawn Boskie", throws: "R", game: "1997-09-03 vs BAL", src: "media/sheffield/1997-hr17/" },
       { id: "2001-hr11", team: "dodgers", year: 2001, label: "Walk-off home run", pitcher: "Matt Whiteside", throws: "R", game: "2001-05-12 vs ATL", src: "media/sheffield/2001-hr11/" },
       { id: "1999-hr1", team: "dodgers", year: 1999, label: "Walk-off home run", pitcher: "Brian Anderson", throws: "L", game: "1999-04-06 vs ARI", src: "media/sheffield/1999-hr1/" },
-      { id: "2004-hr26", team: "yankees", year: 2004, label: "Home run #26", pitcher: "Miguel Batista", throws: "R", game: "2004-08-08 vs TOR", src: "media/sheffield/2004-hr26/" },
-      { id: "2004-hr3", team: "yankees", year: 2004, label: "Home run #3 (short clip)", pitcher: "Jamie Moyer", throws: "L", game: "2004-05-15 vs SEA", src: "media/sheffield/2004-hr3/" },
+      { id: "2004-hr21", team: "yankees", year: 2004, label: "400th career home run (short clip)", pitcher: "Micheal Nakamura", throws: "R", game: "2004-07-27 at TOR", src: "media/sheffield/2004-hr21/" },
     ],
   },
 ];
