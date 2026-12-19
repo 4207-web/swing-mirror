@@ -343,7 +343,7 @@ window.HITTERS = [
   ],
   "why": "Four batting titles in the decade · Four more batting titles; .394 in 1994",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "dale-murphy",
@@ -409,7 +409,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "dave-winfield",
@@ -431,7 +431,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "barry-bonds",

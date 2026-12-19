@@ -621,4 +621,52 @@ window.PLAYERS = [
       { id: "2013-hr5", team: "rockies", year: 2013, label: "Solo home run", pitcher: "Matt Magill", throws: "R", game: "2013-06-02 vs LAD", src: "media/helton/2013-hr5/" },
     ],
   },
+  {
+    id: "dawson",
+    name: "Andre Dawson",
+    bats: "R",
+    teams: [
+      { id: "cubs", name: "Cubs", years: "1987–92" },
+      { id: "expos", name: "Expos", years: "1976–86" },
+      { id: "redsox", name: "Red Sox", years: "1993–94" },
+    ],
+    gaps: {
+      "cubs:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "expos:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "expos:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "redsox:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "redsox:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1989-hr13", team: "cubs", year: 1989, label: "Go-ahead home run in extras (SD video)", pitcher: "Mike Roesler", throws: "R", game: "1989-08-15 at CIN", src: "media/dawson/1989-hr13/" },
+    ],
+  },
+  {
+    id: "gwynn",
+    name: "Tony Gwynn",
+    bats: "L",
+    teams: [
+      { id: "padres", name: "Padres", years: "1982–2001" },
+    ],
+    gaps: {
+      "padres:R": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1998-hr5", team: "padres", year: 1998, label: "Solo home run off Glavine (SD video)", pitcher: "Tom Glavine", throws: "L", game: "1998-05-08 at ATL", src: "media/gwynn/1998-hr5/" },
+    ],
+  },
+  {
+    id: "puckett",
+    name: "Kirby Puckett",
+    bats: "R",
+    teams: [
+      { id: "twins", name: "Twins", years: "1984–95" },
+    ],
+    gaps: {
+      "twins:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1995-hr15", team: "twins", year: 1995, label: "Walk-off home run (SD video)", pitcher: "Bobby Ayala", throws: "R", game: "1995-08-15 vs SEA", src: "media/puckett/1995-hr15/" },
+    ],
+  },
 ];
