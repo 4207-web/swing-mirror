@@ -387,7 +387,7 @@ window.HITTERS = [
   ],
   "why": "1983 MVP; power-hitting shortstop who redefined the position",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "tim-raines",

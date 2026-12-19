@@ -805,4 +805,18 @@ window.PLAYERS = [
       { id: "2002-hr28", team: "expos", year: 2002, label: "Walk-off home run off Schilling (SD video)", pitcher: "Curt Schilling", throws: "R", game: "2002-08-01 vs ARI", src: "media/vladsr/2002-hr28/" },
     ],
   },
+  {
+    id: "ripken",
+    name: "Cal Ripken Jr.",
+    bats: "R",
+    teams: [
+      { id: "orioles", name: "Orioles", years: "1981–2001" },
+    ],
+    gaps: {
+      "orioles:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2001-hr14", team: "orioles", year: 2001, label: "Final career home run (SD video)", pitcher: "Orlando Hernández", throws: "R", game: "2001-09-23 vs NYY", src: "media/ripken/2001-hr14/" },
+    ],
+  },
 ];
