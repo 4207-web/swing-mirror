@@ -721,7 +721,7 @@ window.HITTERS = [
   ],
   "why": "Three MVPs (2014, 2016, 2019); highest WAR of the decade",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "joey-votto",
@@ -743,7 +743,7 @@ window.HITTERS = [
   ],
   "why": "59 HR and the MVP in 2017",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "nelson-cruz",
@@ -789,7 +789,7 @@ window.HITTERS = [
   ],
   "why": "2018 MVP and batting title · Still an MVP-level bat for the Dodgers",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "paul-goldschmidt",

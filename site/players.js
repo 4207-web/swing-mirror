@@ -315,4 +315,51 @@ window.PLAYERS = [
       { id: "2021-hr14", team: "dodgers", year: 2021, label: "676th career home run", pitcher: "Reid Detmers", throws: "L", game: "2021-08-08 vs LAA", src: "media/pujols/2021-hr14/" },
     ],
   },
+  {
+    id: "trout",
+    name: "Mike Trout",
+    bats: "R",
+    teams: [
+      { id: "angels", name: "Angels", years: "2011–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr13", team: "angels", year: 2026, label: "Two-run home run #13", pitcher: "Nathan Eovaldi", throws: "R", game: "2026-05-23 vs TEX", src: "media/trout/2026-hr13/" },
+      { id: "2014-hr9", team: "angels", year: 2014, label: "Home run #9 to center", pitcher: "Danny Duffy", throws: "L", game: "2014-05-23 vs KCR", src: "media/trout/2014-hr9/" },
+    ],
+  },
+  {
+    id: "betts",
+    name: "Mookie Betts",
+    bats: "R",
+    teams: [
+      { id: "dodgers", name: "Dodgers", years: "2020–" },
+      { id: "redsox", name: "Red Sox", years: "2014–19" },
+    ],
+    gaps: {
+      "dodgers:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "redsox:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2026-hr23", team: "dodgers", year: 2026, label: "Go-ahead home run #23", pitcher: "Matt Wilkinson", throws: "L", game: "2026-09-26 at SFG", src: "media/betts/2026-hr23/" },
+      { id: "2019-hr15", team: "redsox", year: 2019, label: "Home run #15", pitcher: "Thomas Eshelman", throws: "R", game: "2019-07-20 at BAL", src: "media/betts/2019-hr15/" },
+    ],
+  },
+  {
+    id: "stanton",
+    name: "Giancarlo Stanton",
+    bats: "R",
+    teams: [
+      { id: "yankees", name: "Yankees", years: "2018–" },
+      { id: "marlins", name: "Marlins", years: "2010–17" },
+    ],
+    gaps: {
+      "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2021-hr24", team: "yankees", year: 2021, label: "472-foot home run", pitcher: "Sean Manaea", throws: "L", game: "2021-08-27 at OAK", src: "media/stanton/2021-hr24/" },
+      { id: "2015-hr26", team: "marlins", year: 2015, label: "479-foot home run (short clip)", pitcher: "Carlos Martínez", throws: "R", game: "2015-06-23 vs STL", src: "media/stanton/2015-hr26/" },
+      { id: "2012-hr18", team: "marlins", year: 2012, label: "Line-drive home run", pitcher: "Cole Hamels", throws: "L", game: "2012-06-30 vs PHI", src: "media/stanton/2012-hr18/" },
+    ],
+  },
 ];
