@@ -895,12 +895,12 @@ window.PLAYERS = [
       { id: "marlins", name: "Marlins", years: "2013–17" },
     ],
     gaps: {
-      "brewers:R": "Searched 2026-12-18: no clean broadcast video found.",
       "marlins:R": "Searched 2026-12-18: no clean broadcast video found.",
       "marlins:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
       { id: "2026-hr3", team: "brewers", year: 2026, label: "Opens the scoring at Wrigley", pitcher: "Shota Imanaga", throws: "L", game: "2026-05-18 at CHC", src: "media/yelich/2026-hr3/" },
+      { id: "2026-hr10", team: "brewers", year: 2026, label: "Go-ahead home run at Wrigley", pitcher: "Daniel Palencia", throws: "R", game: "2026-09-01 at CHC", src: "media/yelich/2026-hr10/" },
     ],
   },
   {
