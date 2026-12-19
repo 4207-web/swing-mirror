@@ -610,7 +610,7 @@ window.HITTERS = [
   ],
   "why": "262 hits in 2004; ten straight 200-hit seasons",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "vladimir-guerrero",
@@ -911,7 +911,7 @@ window.HITTERS = [
   ],
   "why": "2026 unanimous AL MVP; the decade’s most feared DH bat",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "ronald-acuna-jr",
@@ -944,7 +944,7 @@ window.HITTERS = [
   ],
   "why": "48 HR in 2021; led the 2025 Blue Jays to the World Series",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "pete-crow-armstrong",

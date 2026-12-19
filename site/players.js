@@ -399,4 +399,50 @@ window.PLAYERS = [
       { id: "2006-hr31", team: "whitesox", year: 2006, label: "Upper-deck home run (short clip)", pitcher: "Mike Mussina", throws: "R", game: "2006-07-15 at NYY", src: "media/thome/2006-hr31/" },
     ],
   },
+  {
+    id: "ichiro",
+    name: "Ichiro Suzuki",
+    bats: "L",
+    teams: [
+      { id: "mariners", name: "Mariners", years: "2001–12, 2018" },
+      { id: "yankees", name: "Yankees", years: "2012–14" },
+      { id: "marlins", name: "Marlins", years: "2015–17" },
+    ],
+    gaps: {
+      "mariners:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "marlins:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "marlins:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2001-hr1", team: "mariners", year: 2001, label: "First MLB home run", pitcher: "Jeff Zimmerman", throws: "R", game: "2001-04-06 at TEX", src: "media/ichiro/2001-hr1/" },
+      { id: "2013-hr4", team: "yankees", year: 2013, label: "Walk-off home run", pitcher: "Tanner Scheppers", throws: "R", game: "2013-06-25 vs TEX", src: "media/ichiro/2013-hr4/" },
+      { id: "2013-hr5", team: "yankees", year: 2013, label: "Two-run home run (short clip)", pitcher: "Robbie Ross", throws: "L", game: "2013-06-26 vs TEX", src: "media/ichiro/2013-hr5/" },
+    ],
+  },
+  {
+    id: "yordan",
+    name: "Yordan Alvarez",
+    bats: "L",
+    teams: [
+      { id: "astros", name: "Astros", years: "2019–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr40", team: "astros", year: 2026, label: "Home run #40", pitcher: "Seth Lugo", throws: "R", game: "2026-09-17 vs KCR", src: "media/yordan/2026-hr40/" },
+      { id: "2026-hr1", team: "astros", year: 2026, label: "Home run #1 (short clip)", pitcher: "Yusei Kikuchi", throws: "L", game: "2026-03-27 vs LAA", src: "media/yordan/2026-hr1/" },
+    ],
+  },
+  {
+    id: "vlad",
+    name: "Vladimir Guerrero Jr.",
+    bats: "R",
+    teams: [
+      { id: "bluejays", name: "Blue Jays", years: "2019–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2021-hr11", team: "bluejays", year: 2021, label: "465-foot home run", pitcher: "Brandon Kintzler", throws: "R", game: "2021-05-16 vs PHI", src: "media/vlad/2021-hr11/" },
+      { id: "2021-hr36", team: "bluejays", year: 2021, label: "Home run #36", pitcher: "Tyler Alexander", throws: "L", game: "2021-08-20 vs DET", src: "media/vlad/2021-hr36/" },
+    ],
+  },
 ];
