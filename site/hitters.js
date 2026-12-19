@@ -665,7 +665,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "lance-berkman",
@@ -710,7 +710,7 @@ window.HITTERS = [
   ],
   "why": "2012 Triple Crown, the first since 1967; back-to-back MVPs",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "mike-trout",

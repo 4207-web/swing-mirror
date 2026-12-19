@@ -362,4 +362,41 @@ window.PLAYERS = [
       { id: "2012-hr18", team: "marlins", year: 2012, label: "Line-drive home run", pitcher: "Cole Hamels", throws: "L", game: "2012-06-30 vs PHI", src: "media/stanton/2012-hr18/" },
     ],
   },
+  {
+    id: "cabrera",
+    name: "Miguel Cabrera",
+    bats: "R",
+    teams: [
+      { id: "tigers", name: "Tigers", years: "2008–23" },
+      { id: "marlins", name: "Marlins", years: "2003–07" },
+    ],
+    gaps: {
+      "marlins:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2015-hr6", team: "tigers", year: 2015, label: "Two-run home run", pitcher: "Jeremy Guthrie", throws: "R", game: "2015-05-03 at KCR", src: "media/cabrera/2015-hr6/" },
+      { id: "2014-hr16", team: "tigers", year: 2014, label: "Opposite-field home run", pitcher: "Tyler Skaggs", throws: "L", game: "2014-07-25 at LAA", src: "media/cabrera/2014-hr16/" },
+      { id: "2003-hr1", team: "marlins", year: 2003, label: "Walk-off home run in his debut", pitcher: "Al Levine", throws: "R", game: "2003-06-20 vs TBD", src: "media/cabrera/2003-hr1/" },
+    ],
+  },
+  {
+    id: "thome",
+    name: "Jim Thome",
+    bats: "L",
+    teams: [
+      { id: "indians", name: "Indians", years: "1991–2002, 2011" },
+      { id: "phillies", name: "Phillies", years: "2003–05, 2012" },
+      { id: "whitesox", name: "White Sox", years: "2006–09" },
+    ],
+    gaps: {
+      "phillies:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "whitesox:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2000-hr5", team: "indians", year: 2000, label: "Walk-off home run", pitcher: "John Wetteland", throws: "R", game: "2000-04-16 vs TEX", src: "media/thome/2000-hr5/" },
+      { id: "1999-hr14", team: "indians", year: 1999, label: "Two-run home run (short clip)", pitcher: "Gabe White", throws: "L", game: "1999-07-10 vs CIN", src: "media/thome/1999-hr14/" },
+      { id: "2003-hr1", team: "phillies", year: 2003, label: "First home run as a Phillie", pitcher: "Joey Dawley", throws: "R", game: "2003-04-09 vs ATL", src: "media/thome/2003-hr1/" },
+      { id: "2006-hr31", team: "whitesox", year: 2006, label: "Upper-deck home run (short clip)", pitcher: "Mike Mussina", throws: "R", game: "2006-07-15 at NYY", src: "media/thome/2006-hr31/" },
+    ],
+  },
 ];
