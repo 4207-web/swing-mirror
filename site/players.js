@@ -42,7 +42,7 @@ window.PLAYERS = [
     clips: [
       { id: "2001-hr20", team: "giants", year: 2001, label: "Home run #20", pitcher: "Jason Marquis", throws: "R", game: "2001-05-19 at ATL", src: "media/bonds/2001-hr20/" },
       { id: "2000-hr31", team: "giants", year: 2000, label: "Home run #31 (slow-motion replay)", pitcher: "Brian Meadows", throws: "R", game: "2000-07-19 vs SD", src: "media/bonds/2000-hr31/" },
-      { id: "1998-hr26", team: "giants", year: 1998, label: "Home run #26 (400th career)", pitcher: "Kirt Ojala", throws: "L", game: "1998-08-23 at FLA", src: "media/bonds/1998-hr26/" },
+      { id: "2001-hr45", team: "giants", year: 2001, label: "Home run #45", pitcher: "Brian Anderson", throws: "L", game: "2001-07-27 at ARI", src: "media/bonds/2001-hr45/" },
       { id: "1992-hr6", team: "pirates", year: 1992, label: "Home run #6", pitcher: "Bill Sampen", throws: "R", game: "1992-04-20 at MON", src: "media/bonds/1992-hr6/" },
       { id: "1992", team: "pirates", year: 1992, label: "Home run #4", pitcher: "Terry Mulholland", throws: "L", game: "1992-04-12 at PHI", src: "media/bonds/1992/" },
     ],
@@ -162,14 +162,14 @@ window.PLAYERS = [
       { id: "rangers", name: "Rangers", years: "1989, 2007" },
     ],
     gaps: {
-      "cubs:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
       "whitesox:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
-      "rangers:L": "Searched 2026-12-18: no video of a home run off a lefty found.",
     },
     clips: [
       { id: "2001-hr14", team: "cubs", year: 2001, label: "400th career home run", pitcher: "Shane Reynolds", throws: "R", game: "2001-05-16 vs HOU", src: "media/sosa/2001-hr14/" },
       { id: "1990-hr14", team: "whitesox", year: 1990, label: "Home run #14", pitcher: "Mike Moore", throws: "R", game: "1990-09-18 at OAK", src: "media/sosa/1990-hr14/" },
-      { id: "1989-hr1", team: "rangers", year: 1989, label: "First career home run", pitcher: "Roger Clemens", throws: "R", game: "1989-06-21 at BOS", src: "media/sosa/1989-hr1/" },
+      { id: "2007-hr12", team: "rangers", year: 2007, label: "600th career home run", pitcher: "Jason Marquis", throws: "R", game: "2007-06-20 vs CHC", src: "media/sosa/2007-hr12/" },
+      { id: "2003-hr32", team: "cubs", year: 2003, label: "Walk-off home run in the 15th", pitcher: "Jeff Fassero", throws: "L", game: "2003-09-02 vs STL", src: "media/sosa/2003-hr32/" },
+      { id: "2007-hr21", team: "rangers", year: 2007, label: "Final career home run", pitcher: "Joe Saunders", throws: "L", game: "2007-09-26 vs LAA", src: "media/sosa/2007-hr21/" },
     ],
   },
   {
