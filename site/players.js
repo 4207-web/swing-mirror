@@ -75,7 +75,7 @@ window.PLAYERS = [
     clips: [
       { id: "2019-hr33", team: "phillies", year: 2019, label: "Home run #33", pitcher: "Óliver Pérez", throws: "L", game: "2019-09-21 at CLE", src: "media/harper/2019-hr33/" },
       { id: "2018-hr19", team: "nationals", year: 2018, label: "Home run #19", pitcher: "Ty Blach", throws: "L", game: "2018-06-09 vs SF", src: "media/harper/2018-hr19/" },
-      { id: "2019-hr8", team: "phillies", year: 2019, label: "Home run #8", pitcher: "Antonio Senzatela", throws: "R", game: "2019-05-18 vs COL", src: "media/harper/2019-hr8/" },
+      { id: "2026-hr3", team: "phillies", year: 2026, label: "Home run #3 (back-to-back with Schwarber)", pitcher: "Brandon Pfaadt", throws: "R", game: "2026-04-11 vs ARI", src: "media/harper/2026-hr3/" },
       { id: "2018-hr13", team: "nationals", year: 2018, label: "Home run #13", pitcher: "Zack Godley", throws: "R", game: "2018-05-13 at ARI", src: "media/harper/2018-hr13/" },
     ],
   },
@@ -127,8 +127,8 @@ window.PLAYERS = [
       { id: "yankees", name: "Yankees", years: "2016–" },
     ],
     clips: [
-      { id: "2019-hr8", team: "yankees", year: 2019, label: "Home run #8", pitcher: "Brendan McKay", throws: "L", game: "2019-07-05 at TB", src: "media/judge/2019-hr8/" },
-      { id: "2018-hr22", team: "yankees", year: 2018, label: "Home run #22", pitcher: "David Price", throws: "L", game: "2018-07-01 vs BOS", src: "media/judge/2018-hr22/" },
+      { id: "2025-hr48", team: "yankees", year: 2025, label: "Home run #48", pitcher: "Garrett Crochet", throws: "L", game: "2025-09-14 at BOS", src: "media/judge/2025-hr48/" },
+      { id: "2021-hr13", team: "yankees", year: 2021, label: "Home run #13", pitcher: "Robbie Ray", throws: "L", game: "2021-05-27 vs TOR", src: "media/judge/2021-hr13/" },
       { id: "2018-hr20", team: "yankees", year: 2018, label: "Home run #20", pitcher: "Vince Velasquez", throws: "R", game: "2018-06-25 at PHI", src: "media/judge/2018-hr20/" },
     ],
   },

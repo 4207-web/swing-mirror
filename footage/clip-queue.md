@@ -23,7 +23,7 @@ Done 40, to do 0, none found 14.
 | David Ortiz | Red Sox | LHP | done | ortiz/2013-hr11 (Michael Kirkman) |
 | Bryce Harper | Nationals | RHP | done | harper/2018-hr13 (Zack Godley) |
 | Bryce Harper | Nationals | LHP | done | harper/2018-hr19 (Ty Blach) |
-| Bryce Harper | Phillies | RHP | done | harper/2019-hr8 (Antonio Senzatela) |
+| Bryce Harper | Phillies | RHP | done | harper/2026-hr3 (Brandon Pfaadt) |
 | Bryce Harper | Phillies | LHP | done | harper/2019-hr33 (Óliver Pérez) |
 | Manny Ramirez | Indians | RHP | none-found | Searched 2026-12-18: only a fan-shot video from the stands, no broadcast angle. |
 | Manny Ramirez | Indians | LHP | none-found | Searched 2026-12-18: no video found. |
@@ -38,7 +38,7 @@ Done 40, to do 0, none found 14.
 | Rickey Henderson | Dodgers | RHP | done | henderson/2003-hr2 (Woody Williams) |
 | Rickey Henderson | Dodgers | LHP | none-found | He hit 2 home runs for the 2003 Dodgers, both off right-handers. |
 | Aaron Judge | Yankees | RHP | done | judge/2018-hr20 (Vince Velasquez) |
-| Aaron Judge | Yankees | LHP | done | judge/2019-hr8 (Brendan McKay), judge/2018-hr22 (David Price) |
+| Aaron Judge | Yankees | LHP | done | judge/2025-hr48 (Garrett Crochet), judge/2021-hr13 (Robbie Ray) |
 | Alex Rodriguez | Mariners | RHP | done | arod/1996-hr3 (Clint Sodowsky) |
 | Alex Rodriguez | Mariners | LHP | done | arod/1996-hr34 (David Wells) |
 | Alex Rodriguez | Rangers | RHP | done | arod/2001-hr11 (Jon Garland) |
