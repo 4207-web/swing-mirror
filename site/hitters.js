@@ -878,7 +878,7 @@ window.HITTERS = [
   ],
   "why": "Multiple MVPs; first 50-HR, 50-steal season (2024)",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "aaron-judge",
@@ -955,7 +955,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "bobby-witt-jr",
@@ -977,7 +977,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "cal-raleigh",

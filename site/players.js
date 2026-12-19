@@ -207,4 +207,53 @@ window.PLAYERS = [
       { id: "2004-hr21", team: "yankees", year: 2004, label: "400th career home run (short clip)", pitcher: "Micheal Nakamura", throws: "R", game: "2004-07-27 at TOR", src: "media/sheffield/2004-hr21/" },
     ],
   },
+  {
+    id: "ohtani",
+    name: "Shohei Ohtani",
+    bats: "L",
+    teams: [
+      { id: "dodgers", name: "Dodgers", years: "2024–" },
+      { id: "angels", name: "Angels", years: "2018–23" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr30", team: "dodgers", year: 2026, label: "Home run #30", pitcher: "Ryan Feltner", throws: "R", game: "2026-08-18 at COL", src: "media/ohtani/2026-hr30/" },
+      { id: "2026-hr27", team: "dodgers", year: 2026, label: "Two-run home run #27", pitcher: "Daniel Lynch IV", throws: "L", game: "2026-08-12 vs KCR", src: "media/ohtani/2026-hr27/" },
+      { id: "2021-hr25", team: "angels", year: 2021, label: "Home run #25", pitcher: "Pete Fairbanks", throws: "R", game: "2021-06-27 at TBR", src: "media/ohtani/2021-hr25/" },
+      { id: "2021-hr33", team: "angels", year: 2021, label: "Home run #33 (466 feet)", pitcher: "Marco Gonzales", throws: "L", game: "2021-07-09 at SEA", src: "media/ohtani/2021-hr33/" },
+    ],
+  },
+  {
+    id: "crow-armstrong",
+    name: "Pete Crow-Armstrong",
+    bats: "L",
+    teams: [
+      { id: "cubs", name: "Cubs", years: "2023–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr40", team: "cubs", year: 2026, label: "Home run #40 (40/40 season)", pitcher: "Tyler Phillips", throws: "R", game: "2026-09-06 at MIA", src: "media/crow-armstrong/2026-hr40/" },
+      { id: "2026-hr26", team: "cubs", year: 2026, label: "Home run #26, off the scoreboard", pitcher: "Eric Lauer", throws: "L", game: "2026-08-05 vs LAD", src: "media/crow-armstrong/2026-hr26/" },
+    ],
+  },
+  {
+    id: "schwarber",
+    name: "Kyle Schwarber",
+    bats: "L",
+    teams: [
+      { id: "phillies", name: "Phillies", years: "2022–" },
+      { id: "cubs", name: "Cubs", years: "2015–20" },
+      { id: "nationals", name: "Nationals", years: "2021" },
+    ],
+    gaps: {
+      "cubs:R": "Searched 2026-12-18: no clean broadcast video found yet.",
+      "cubs:L": "Searched 2026-12-18: no clean broadcast video found yet.",
+      "nationals:R": "Searched 2026-12-18: no clean broadcast video found yet.",
+    },
+    clips: [
+      { id: "2026-hr2", team: "phillies", year: 2026, label: "Home run #2, off the facing", pitcher: "Zack Littell", throws: "R", game: "2026-03-31 vs WSN", src: "media/schwarber/2026-hr2/" },
+      { id: "2026-hr41", team: "phillies", year: 2026, label: "MLB-leading home run #41", pitcher: "Martín Pérez", throws: "L", game: "2026-09-05 vs ATL", src: "media/schwarber/2026-hr41/" },
+      { id: "2021-hr25", team: "nationals", year: 2021, label: "Home run #25", pitcher: "Rich Hill", throws: "L", game: "2021-06-29 vs TBR", src: "media/schwarber/2021-hr25/" },
+    ],
+  },
 ];
