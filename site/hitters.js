@@ -643,7 +643,7 @@ window.HITTERS = [
   ],
   "why": ".330-plus hitter with huge doubles totals",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "derek-jeter",
@@ -654,7 +654,7 @@ window.HITTERS = [
   ],
   "why": "About 2,000 hits in the decade; face of the Yankees",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "jim-thome",
@@ -687,7 +687,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "gary-sheffield",
@@ -754,7 +754,7 @@ window.HITTERS = [
   ],
   "why": "Most HR of the decade (346)",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "jose-altuve",
@@ -811,7 +811,7 @@ window.HITTERS = [
   ],
   "why": "Top second baseman of the decade; classic smooth lefty swing",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "freddie-freeman",

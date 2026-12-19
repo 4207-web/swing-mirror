@@ -541,4 +541,84 @@ window.PLAYERS = [
       { id: "1998-hr42", team: "rangers", year: 1998, label: "Two-run home run, passes 150 RBI (SD video)", pitcher: "Bryan Rekar", throws: "R", game: "1998-09-13 at TBD", src: "media/jgonzalez/1998-hr42/" },
     ],
   },
+  {
+    id: "cano",
+    name: "Robinson Canó",
+    bats: "L",
+    teams: [
+      { id: "yankees", name: "Yankees", years: "2005–13" },
+      { id: "mariners", name: "Mariners", years: "2014–18" },
+      { id: "mets", name: "Mets", years: "2019–22" },
+    ],
+    gaps: {
+      "yankees:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "mets:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "mets:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2013-hr26", team: "yankees", year: 2013, label: "First-inning solo home run", pitcher: "Erik Johnson", throws: "R", game: "2013-09-04 vs CHW", src: "media/cano/2013-hr26/" },
+      { id: "2017-hr22", team: "mariners", year: 2017, label: "300th career home run (short clip)", pitcher: "Keone Kela", throws: "R", game: "2017-09-21 vs TEX", src: "media/cano/2017-hr22/" },
+      { id: "2015-hr1", team: "mariners", year: 2015, label: "Towering two-run home run", pitcher: "David Huff", throws: "L", game: "2015-04-14 at LAD", src: "media/cano/2015-hr1/" },
+    ],
+  },
+  {
+    id: "jeter",
+    name: "Derek Jeter",
+    bats: "R",
+    teams: [
+      { id: "yankees", name: "Yankees", years: "1995–2014" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2014-hr3", team: "yankees", year: 2014, label: "Solo home run to deep left", pitcher: "Junichi Tazawa", throws: "R", game: "2014-08-01 at BOS", src: "media/jeter/2014-hr3/" },
+      { id: "2010-hr9", team: "yankees", year: 2010, label: "Inside-the-park home run", pitcher: "Bruce Chen", throws: "L", game: "2010-07-22 vs KCR", src: "media/jeter/2010-hr9/" },
+    ],
+  },
+  {
+    id: "cruz",
+    name: "Nelson Cruz",
+    bats: "R",
+    teams: [
+      { id: "mariners", name: "Mariners", years: "2015–18" },
+      { id: "rangers", name: "Rangers", years: "2006–13" },
+      { id: "twins", name: "Twins", years: "2019–21" },
+    ],
+    gaps: {
+      "mariners:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "mariners:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "rangers:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "twins:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "twins:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2013-hr11", team: "rangers", year: 2013, label: "Solo home run to right", pitcher: "Evan Reed", throws: "R", game: "2013-05-16 vs DET", src: "media/cruz/2013-hr11/" },
+    ],
+  },
+  {
+    id: "howard",
+    name: "Ryan Howard",
+    bats: "L",
+    teams: [
+      { id: "phillies", name: "Phillies", years: "2004–16" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2015-hr3", team: "phillies", year: 2015, label: "Three-run home run", pitcher: "Trevor Cahill", throws: "R", game: "2015-04-26 vs ATL", src: "media/howard/2015-hr3/" },
+      { id: "2014-hr15", team: "phillies", year: 2014, label: "Two-run home run to center", pitcher: "Wei-Chung Wang", throws: "L", game: "2014-07-10 at MIL", src: "media/howard/2014-hr15/" },
+    ],
+  },
+  {
+    id: "helton",
+    name: "Todd Helton",
+    bats: "L",
+    teams: [
+      { id: "rockies", name: "Rockies", years: "1997–2013" },
+    ],
+    gaps: {
+      "rockies:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2013-hr5", team: "rockies", year: 2013, label: "Solo home run", pitcher: "Matt Magill", throws: "R", game: "2013-06-02 vs LAD", src: "media/helton/2013-hr5/" },
+    ],
+  },
 ];
