@@ -819,4 +819,24 @@ window.PLAYERS = [
       { id: "2001-hr14", team: "orioles", year: 2001, label: "Final career home run (SD video)", pitcher: "Orlando Hernández", throws: "R", game: "2001-09-23 vs NYY", src: "media/ripken/2001-hr14/" },
     ],
   },
+  {
+    id: "mccutchen",
+    name: "Andrew McCutchen",
+    bats: "R",
+    teams: [
+      { id: "pirates", name: "Pirates", years: "2009–18, 2023–" },
+      { id: "phillies", name: "Phillies", years: "2019–21" },
+      { id: "giants", name: "Giants", years: "2018" },
+    ],
+    gaps: {
+      "pirates:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "phillies:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "phillies:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "giants:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "giants:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2013-hr15", team: "pirates", year: 2013, label: "Two-run home run to left", pitcher: "Tyler Lyons", throws: "L", game: "2013-07-30 vs STL", src: "media/mccutchen/2013-hr15/" },
+    ],
+  },
 ];
