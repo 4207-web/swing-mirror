@@ -834,7 +834,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "buster-posey",
@@ -867,7 +867,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "shohei-ohtani",

@@ -886,4 +886,38 @@ window.PLAYERS = [
       { id: "1989-hr6", team: "phillies", year: 1989, label: "Final career home run (SD video, short clip)", pitcher: "Jim Deshaies", throws: "L", game: "1989-05-02 vs HOU", src: "media/schmidt/1989-hr6/" },
     ],
   },
+  {
+    id: "yelich",
+    name: "Christian Yelich",
+    bats: "L",
+    teams: [
+      { id: "brewers", name: "Brewers", years: "2018–" },
+      { id: "marlins", name: "Marlins", years: "2013–17" },
+    ],
+    gaps: {
+      "brewers:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "marlins:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "marlins:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2026-hr3", team: "brewers", year: 2026, label: "Opens the scoring at Wrigley", pitcher: "Shota Imanaga", throws: "L", game: "2026-05-18 at CHC", src: "media/yelich/2026-hr3/" },
+    ],
+  },
+  {
+    id: "encarnacion",
+    name: "Edwin Encarnación",
+    bats: "R",
+    teams: [
+      { id: "bluejays", name: "Blue Jays", years: "2009–16" },
+      { id: "indians", name: "Indians", years: "2017–18" },
+    ],
+    gaps: {
+      "bluejays:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "indians:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "indians:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2014-hr10", team: "bluejays", year: 2014, label: "Second homer of the game, to left", pitcher: "Félix Doubront", throws: "L", game: "2014-05-20 at BOS", src: "media/encarnacion/2014-hr10/" },
+    ],
+  },
 ];
