@@ -912,12 +912,12 @@ window.PLAYERS = [
       { id: "indians", name: "Indians", years: "2017–18" },
     ],
     gaps: {
-      "bluejays:R": "Searched 2026-12-18: no clean broadcast video found.",
       "indians:R": "Searched 2026-12-18: no clean broadcast video found.",
       "indians:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
       { id: "2014-hr10", team: "bluejays", year: 2014, label: "Second homer of the game, to left", pitcher: "Félix Doubront", throws: "L", game: "2014-05-20 at BOS", src: "media/encarnacion/2014-hr10/" },
+      { id: "2015-hr5", team: "bluejays", year: 2015, label: "Home run vs Boston", pitcher: "Joe Kelly", throws: "R", game: "2015-05-09 vs BOS", src: "media/encarnacion/2015-hr5/" },
     ],
   },
   {
