@@ -765,7 +765,7 @@ window.HITTERS = [
   ],
   "why": "Three batting titles; 2017 MVP",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "bryce-harper",
@@ -823,7 +823,7 @@ window.HITTERS = [
   ],
   "why": "2020 MVP; 2024 World Series MVP",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "christian-yelich",

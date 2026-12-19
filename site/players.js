@@ -491,4 +491,34 @@ window.PLAYERS = [
       { id: "2023-hr3", team: "royals", year: 2023, label: "Solo home run (short clip)", pitcher: "Martín Pérez", throws: "L", game: "2023-04-19 vs TEX", src: "media/witt/2023-hr3/" },
     ],
   },
+  {
+    id: "freeman",
+    name: "Freddie Freeman",
+    bats: "L",
+    teams: [
+      { id: "dodgers", name: "Dodgers", years: "2022–" },
+      { id: "braves", name: "Braves", years: "2010–21" },
+    ],
+    gaps: {
+      "dodgers:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2026-hr14", team: "dodgers", year: 2026, label: "430-foot home run", pitcher: "J.T. Ginn", throws: "R", game: "2026-07-01 at ATH", src: "media/freeman/2026-hr14/" },
+      { id: "2015-hr11", team: "braves", year: 2015, label: "Go-ahead solo home run", pitcher: "Andrew Cashner", throws: "R", game: "2015-06-11 vs SDP", src: "media/freeman/2015-hr11/" },
+      { id: "2014-hr8", team: "braves", year: 2014, label: "Solo home run to left-center", pitcher: "Jaime García", throws: "L", game: "2014-05-18 at STL", src: "media/freeman/2014-hr8/" },
+    ],
+  },
+  {
+    id: "altuve",
+    name: "José Altuve",
+    bats: "R",
+    teams: [
+      { id: "astros", name: "Astros", years: "2011–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2015-hr15", team: "astros", year: 2015, label: "Solo home run to left", pitcher: "Jeremy Hellickson", throws: "R", game: "2015-10-03 at ARI", src: "media/altuve/2015-hr15/" },
+      { id: "2015-hr12", team: "astros", year: 2015, label: "Solo home run off Cole Hamels", pitcher: "Cole Hamels", throws: "L", game: "2015-09-14 at TEX", src: "media/altuve/2015-hr12/" },
+    ],
+  },
 ];
