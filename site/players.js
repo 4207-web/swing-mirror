@@ -182,9 +182,9 @@ window.PLAYERS = [
     ],
     clips: [
       { id: "1999-hr39", team: "cardinals", year: 1999, label: "Home run #39", pitcher: "Bobby M. Jones", throws: "L", game: "1999-07-31 vs COL", src: "media/mcgwire/1999-hr39/" },
-      { id: "1996-hr36", team: "athletics", year: 1996, label: "Home run #36", pitcher: "James Baldwin", throws: "R", game: "1996-07-24 at CHW", src: "media/mcgwire/1996-hr36/" },
-      { id: "1989-hr16", team: "athletics", year: 1989, label: "100th career home run", pitcher: "Charlie Leibrandt", throws: "L", game: "1989-07-05 vs KCR", src: "media/mcgwire/1989-hr16/" },
-      { id: "1998-hr13", team: "cardinals", year: 1998, label: "Home run #13", pitcher: "Rick Reed", throws: "R", game: "1998-05-08 at NYM", src: "media/mcgwire/1998-hr13/" },
+      { id: "1996-hr51", team: "athletics", year: 1996, label: "Home run #51", pitcher: "Bob Wolcott", throws: "R", game: "1996-09-22 at SEA", src: "media/mcgwire/1996-hr51/" },
+      { id: "1997-hr27", team: "athletics", year: 1997, label: "538-foot home run (short clip)", pitcher: "Randy Johnson", throws: "L", game: "1997-06-24 at SEA", src: "media/mcgwire/1997-hr27/" },
+      { id: "1999-hr51", team: "cardinals", year: 1999, label: "Home run #51", pitcher: "Javier Vázquez", throws: "R", game: "1999-08-24 at MON", src: "media/mcgwire/1999-hr51/" },
     ],
   },
   {

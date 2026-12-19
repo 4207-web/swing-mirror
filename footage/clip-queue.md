@@ -51,9 +51,9 @@ Done 39, to do 0, none found 15.
 | Sammy Sosa | White Sox | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
 | Sammy Sosa | Rangers | RHP | done | sosa/1989-hr1 (Roger Clemens) |
 | Sammy Sosa | Rangers | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
-| Mark McGwire | A's | RHP | done | mcgwire/1996-hr36 (James Baldwin) |
-| Mark McGwire | A's | LHP | done | mcgwire/1989-hr16 (Charlie Leibrandt) |
-| Mark McGwire | Cardinals | RHP | done | mcgwire/1998-hr13 (Rick Reed) |
+| Mark McGwire | A's | RHP | done | mcgwire/1996-hr51 (Bob Wolcott) |
+| Mark McGwire | A's | LHP | done | mcgwire/1997-hr27 (Randy Johnson) |
+| Mark McGwire | Cardinals | RHP | done | mcgwire/1999-hr51 (Javier Vázquez) |
 | Mark McGwire | Cardinals | LHP | done | mcgwire/1999-hr39 (Bobby M. Jones) |
 | Gary Sheffield | Marlins | RHP | done | sheffield/1997-hr17 (Shawn Boskie) |
 | Gary Sheffield | Marlins | LHP | none-found | Searched 2026-12-18: no video of a home run off a lefty found. |
