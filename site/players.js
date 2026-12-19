@@ -669,4 +669,24 @@ window.PLAYERS = [
       { id: "1995-hr15", team: "twins", year: 1995, label: "Walk-off home run (SD video)", pitcher: "Bobby Ayala", throws: "R", game: "1995-08-15 vs SEA", src: "media/puckett/1995-hr15/" },
     ],
   },
+  {
+    id: "belle",
+    name: "Albert Belle",
+    bats: "R",
+    teams: [
+      { id: "indians", name: "Indians", years: "1989–96" },
+      { id: "whitesox", name: "White Sox", years: "1997–98" },
+      { id: "orioles", name: "Orioles", years: "1999–2000" },
+    ],
+    gaps: {
+      "indians:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "whitesox:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "whitesox:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "orioles:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "orioles:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1996-hr36", team: "indians", year: 1996, label: "Walk-off grand slam (SD video)", pitcher: "Bill Risley", throws: "R", game: "1996-07-31 vs TOR", src: "media/belle/1996-hr36/" },
+    ],
+  },
 ];
