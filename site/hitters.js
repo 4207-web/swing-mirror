@@ -900,7 +900,7 @@ window.HITTERS = [
   ],
   "why": "2020 batting title; elite plate discipline since age 20",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "yordan-alvarez",

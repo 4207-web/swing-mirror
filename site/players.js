@@ -445,4 +445,24 @@ window.PLAYERS = [
       { id: "2021-hr36", team: "bluejays", year: 2021, label: "Home run #36", pitcher: "Tyler Alexander", throws: "L", game: "2021-08-20 vs DET", src: "media/vlad/2021-hr36/" },
     ],
   },
+  {
+    id: "soto",
+    name: "Juan Soto",
+    bats: "L",
+    teams: [
+      { id: "mets", name: "Mets", years: "2025–" },
+      { id: "nationals", name: "Nationals", years: "2018–22" },
+      { id: "padres", name: "Padres", years: "2022–23" },
+    ],
+    gaps: {
+      "nationals:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "padres:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "padres:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2026-hr24", team: "mets", year: 2026, label: "108-mph home run to center", pitcher: "Sandy Alcantara", throws: "R", game: "2026-09-08 at MIA", src: "media/soto/2026-hr24/" },
+      { id: "2026-hr25", team: "mets", year: 2026, label: "Home run in the Bronx", pitcher: "Tim Hill", throws: "L", game: "2026-09-12 at NYY", src: "media/soto/2026-hr25/" },
+      { id: "2022-hr21", team: "nationals", year: 2022, label: "Home run off Max Scherzer", pitcher: "Max Scherzer", throws: "R", game: "2022-08-01 vs NYM", src: "media/soto/2022-hr21/" },
+    ],
+  },
 ];
