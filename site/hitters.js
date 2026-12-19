@@ -209,7 +209,7 @@ window.HITTERS = [
   ],
   "why": "Three straight NL home run titles (1974 to 1976) · Three MVPs (1980, 1981, 1986); most HR of the decade (313)",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "willie-stargell",
@@ -320,7 +320,7 @@ window.HITTERS = [
   ],
   "why": "Five batting titles; seven straight 200-hit seasons",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "eddie-murray",

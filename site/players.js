@@ -852,4 +852,38 @@ window.PLAYERS = [
       { id: "2026-hr4", team: "orioles", year: 2026, label: "Go-ahead home run", pitcher: "Chris Murphy", throws: "L", game: "2026-04-07 at CHW", src: "media/gunnar/2026-hr4/" },
     ],
   },
+  {
+    id: "boggs",
+    name: "Wade Boggs",
+    bats: "L",
+    teams: [
+      { id: "redsox", name: "Red Sox", years: "1982–92" },
+      { id: "yankees", name: "Yankees", years: "1993–97" },
+      { id: "devilrays", name: "Devil Rays", years: "1998–99" },
+    ],
+    gaps: {
+      "redsox:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "yankees:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "devilrays:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "devilrays:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1987-hr24", team: "redsox", year: 1987, label: "Home run #24 (SD video)", pitcher: "Walt Terrell", throws: "R", game: "1987-09-22 vs DET", src: "media/boggs/1987-hr24/" },
+    ],
+  },
+  {
+    id: "schmidt",
+    name: "Mike Schmidt",
+    bats: "R",
+    teams: [
+      { id: "phillies", name: "Phillies", years: "1972–89" },
+    ],
+    gaps: {
+      "phillies:R": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1989-hr6", team: "phillies", year: 1989, label: "Final career home run (SD video, short clip)", pitcher: "Jim Deshaies", throws: "L", game: "1989-05-02 vs HOU", src: "media/schmidt/1989-hr6/" },
+    ],
+  },
 ];
