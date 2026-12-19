@@ -245,14 +245,13 @@ window.PLAYERS = [
       { id: "cubs", name: "Cubs", years: "2015–20" },
       { id: "nationals", name: "Nationals", years: "2021" },
     ],
-    gaps: {
-      "cubs:R": "Searched 2026-12-18: no clean broadcast video found yet.",
-      "cubs:L": "Searched 2026-12-18: no clean broadcast video found yet.",
-      "nationals:R": "Searched 2026-12-18: no clean broadcast video found yet.",
-    },
+    gaps: {},
     clips: [
       { id: "2026-hr2", team: "phillies", year: 2026, label: "Home run #2, off the facing", pitcher: "Zack Littell", throws: "R", game: "2026-03-31 vs WSN", src: "media/schwarber/2026-hr2/" },
       { id: "2026-hr41", team: "phillies", year: 2026, label: "MLB-leading home run #41", pitcher: "Martín Pérez", throws: "L", game: "2026-09-05 vs ATL", src: "media/schwarber/2026-hr41/" },
+      { id: "2017-hr9", team: "cubs", year: 2017, label: "Grand slam", pitcher: "Mike Leake", throws: "R", game: "2017-06-03 vs STL", src: "media/schwarber/2017-hr9/" },
+      { id: "2017-hr1", team: "cubs", year: 2017, label: "Home run #1 (short clip)", pitcher: "Brett Cecil", throws: "L", game: "2017-04-06 at STL", src: "media/schwarber/2017-hr1/" },
+      { id: "2021-hr23", team: "nationals", year: 2021, label: "Home run #23", pitcher: "Jerad Eickhoff", throws: "R", game: "2021-06-28 vs NYM", src: "media/schwarber/2021-hr23/" },
       { id: "2021-hr25", team: "nationals", year: 2021, label: "Home run #25", pitcher: "Rich Hill", throws: "L", game: "2021-06-29 vs TBR", src: "media/schwarber/2021-hr25/" },
     ],
   },
