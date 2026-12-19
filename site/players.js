@@ -689,4 +689,54 @@ window.PLAYERS = [
       { id: "1996-hr36", team: "indians", year: 1996, label: "Walk-off grand slam (SD video)", pitcher: "Bill Risley", throws: "R", game: "1996-07-31 vs TOR", src: "media/belle/1996-hr36/" },
     ],
   },
+  {
+    id: "seager",
+    name: "Corey Seager",
+    bats: "L",
+    teams: [
+      { id: "rangers", name: "Rangers", years: "2022–" },
+      { id: "dodgers", name: "Dodgers", years: "2015–21" },
+    ],
+    gaps: {
+      "rangers:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2026-hr1", team: "rangers", year: 2026, label: "First home run of 2026 (short clip)", pitcher: "Aaron Nola", throws: "R", game: "2026-03-28 at PHI", src: "media/seager/2026-hr1/" },
+      { id: "2015-hr1", team: "dodgers", year: 2015, label: "First career home run (short clip)", pitcher: "Josh Collmenter", throws: "R", game: "2015-09-12 at ARI", src: "media/seager/2015-hr1/" },
+      { id: "2021-hr3", team: "dodgers", year: 2021, label: "Two-run home run", pitcher: "Justus Sheffield", throws: "L", game: "2021-04-19 at SEA", src: "media/seager/2021-hr3/" },
+    ],
+  },
+  {
+    id: "posey",
+    name: "Buster Posey",
+    bats: "R",
+    teams: [
+      { id: "giants", name: "Giants", years: "2009–21" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2015-hr5", team: "giants", year: 2015, label: "Two-run home run to left", pitcher: "Sam Deduno", throws: "R", game: "2015-05-13 at HOU", src: "media/posey/2015-hr5/" },
+      { id: "2013-hr12", team: "giants", year: 2013, label: "Solo home run", pitcher: "Drew Pomeranz", throws: "L", game: "2013-06-30 at COL", src: "media/posey/2013-hr12/" },
+    ],
+  },
+  {
+    id: "goldschmidt",
+    name: "Paul Goldschmidt",
+    bats: "R",
+    teams: [
+      { id: "diamondbacks", name: "D-backs", years: "2011–18" },
+      { id: "cardinals", name: "Cardinals", years: "2019–24" },
+      { id: "yankees", name: "Yankees", years: "2025" },
+    ],
+    gaps: {
+      "cardinals:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "yankees:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2016-hr19", team: "diamondbacks", year: 2016, label: "Walk-off solo home run", pitcher: "John Gant", throws: "R", game: "2016-08-22 vs ATL", src: "media/goldschmidt/2016-hr19/" },
+      { id: "2013-hr5", team: "diamondbacks", year: 2013, label: "Majestic two-run home run", pitcher: "Jorge De La Rosa", throws: "L", game: "2013-04-25 vs COL", src: "media/goldschmidt/2013-hr5/" },
+      { id: "2019-hr23", team: "cardinals", year: 2019, label: "Go-ahead three-run home run", pitcher: "Ryan Pressly", throws: "R", game: "2019-07-26 vs HOU", src: "media/goldschmidt/2019-hr23/" },
+    ],
+  },
 ];

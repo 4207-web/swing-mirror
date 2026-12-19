@@ -800,7 +800,7 @@ window.HITTERS = [
   ],
   "why": "Most consistent first baseman of the decade",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "robinson-cano",
@@ -845,7 +845,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "andrew-mccutchen",
@@ -999,7 +999,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "gunnar-henderson",
