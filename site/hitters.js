@@ -75,7 +75,7 @@ window.HITTERS = [
   ],
   "why": "1967 Triple Crown and MVP",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "willie-mccovey",

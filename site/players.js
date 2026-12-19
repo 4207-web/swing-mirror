@@ -961,4 +961,18 @@ window.PLAYERS = [
       { id: "1992-hr8", team: "brewers", year: 1992, label: "Home run at Fenway (SD video)", pitcher: "Frank Viola", throws: "L", game: "1992-09-15 at BOS", src: "media/yount/1992-hr8/" },
     ],
   },
+  {
+    id: "yaz",
+    name: "Carl Yastrzemski",
+    bats: "L",
+    teams: [
+      { id: "redsox", name: "Red Sox", years: "1961–83" },
+    ],
+    gaps: {
+      "redsox:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1983-hr8", team: "redsox", year: 1983, label: "Home run off Don Sutton (SD video, short clip)", pitcher: "Don Sutton", throws: "R", game: "1983-07-30 vs MIL", src: "media/yaz/1983-hr8/" },
+    ],
+  },
 ];
