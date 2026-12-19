@@ -242,7 +242,7 @@ window.HITTERS = [
   ],
   "why": "1977 MVP with 52 HR",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "lou-brock",

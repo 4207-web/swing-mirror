@@ -975,4 +975,21 @@ window.PLAYERS = [
       { id: "1983-hr8", team: "redsox", year: 1983, label: "Home run off Don Sutton (SD video, short clip)", pitcher: "Don Sutton", throws: "R", game: "1983-07-30 vs MIL", src: "media/yaz/1983-hr8/" },
     ],
   },
+  {
+    id: "foster",
+    name: "George Foster",
+    bats: "R",
+    teams: [
+      { id: "reds", name: "Reds", years: "1971–81" },
+      { id: "mets", name: "Mets", years: "1982–86" },
+    ],
+    gaps: {
+      "reds:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "reds:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "mets:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1985-hr13", team: "mets", year: 1985, label: "Two-run homer at Riverfront (SD video, short clip)", pitcher: "Jay Tibbs", throws: "R", game: "1985-07-08 at CIN", src: "media/foster/1985-hr13/" },
+    ],
+  },
 ];
