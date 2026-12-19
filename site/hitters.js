@@ -509,7 +509,7 @@ window.HITTERS = [
   ],
   "why": "Two batting titles; the model designated hitter",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "larry-walker",
@@ -520,7 +520,7 @@ window.HITTERS = [
   ],
   "why": "1997 MVP with a .366 average and 49 HR",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "sammy-sosa",
@@ -621,7 +621,7 @@ window.HITTERS = [
   ],
   "why": "2004 MVP; famous for hitting pitches anywhere",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "david-ortiz",
@@ -732,7 +732,7 @@ window.HITTERS = [
   ],
   "why": "The decade’s on-base king; 2010 MVP",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "giancarlo-stanton",

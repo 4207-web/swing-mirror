@@ -739,4 +739,70 @@ window.PLAYERS = [
       { id: "2019-hr23", team: "cardinals", year: 2019, label: "Go-ahead three-run home run", pitcher: "Ryan Pressly", throws: "R", game: "2019-07-26 vs HOU", src: "media/goldschmidt/2019-hr23/" },
     ],
   },
+  {
+    id: "votto",
+    name: "Joey Votto",
+    bats: "L",
+    teams: [
+      { id: "reds", name: "Reds", years: "2007–23" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2015-hr8", team: "reds", year: 2015, label: "Solo home run off Strasburg", pitcher: "Stephen Strasburg", throws: "R", game: "2015-05-29 vs WSN", src: "media/votto/2015-hr8/" },
+      { id: "2015-hr19", team: "reds", year: 2015, label: "Tie-breaking home run", pitcher: "Jaime García", throws: "L", game: "2015-07-28 at STL", src: "media/votto/2015-hr19/" },
+    ],
+  },
+  {
+    id: "walker",
+    name: "Larry Walker",
+    bats: "L",
+    teams: [
+      { id: "rockies", name: "Rockies", years: "1995–2004" },
+      { id: "expos", name: "Expos", years: "1989–94" },
+      { id: "cardinals", name: "Cardinals", years: "2004–05" },
+    ],
+    gaps: {
+      "rockies:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "expos:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "expos:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "cardinals:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1997-hr18", team: "rockies", year: 1997, label: "Back-to-back-to-back home runs (SD video)", pitcher: "Rick Helling", throws: "R", game: "1997-06-07 vs FLA", src: "media/walker/1997-hr18/" },
+      { id: "2005-hr10", team: "cardinals", year: 2005, label: "Home run into McCovey Cove (short clip)", pitcher: "Jason Schmidt", throws: "R", game: "2005-07-08 at SFG", src: "media/walker/2005-hr10/" },
+    ],
+  },
+  {
+    id: "edgar",
+    name: "Edgar Martínez",
+    bats: "R",
+    teams: [
+      { id: "mariners", name: "Mariners", years: "1987–2004" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2001-hr15", team: "mariners", year: 2001, label: "Home run off Roy Halladay (SD video)", pitcher: "Roy Halladay", throws: "R", game: "2001-08-07 vs TOR", src: "media/edgar/2001-hr15/" },
+      { id: "2000-hr37", team: "mariners", year: 2000, label: "37th home run of 2000 (SD video)", pitcher: "Kent Mercker", throws: "L", game: "2000-09-30 at ANA", src: "media/edgar/2000-hr37/" },
+    ],
+  },
+  {
+    id: "vladsr",
+    name: "Vladimir Guerrero",
+    bats: "R",
+    teams: [
+      { id: "angels", name: "Angels", years: "2004–09" },
+      { id: "expos", name: "Expos", years: "1996–2003" },
+      { id: "rangers", name: "Rangers", years: "2010" },
+    ],
+    gaps: {
+      "angels:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "expos:L": "Searched 2026-12-18: no clean broadcast video found.",
+      "rangers:R": "Searched 2026-12-18: no clean broadcast video found.",
+      "rangers:L": "Searched 2026-12-18: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2007-hr3", team: "angels", year: 2007, label: "Tape-measure home run (SD video)", pitcher: "Jay Witasick", throws: "R", game: "2007-04-06 vs OAK", src: "media/vladsr/2007-hr3/" },
+      { id: "2002-hr28", team: "expos", year: 2002, label: "Walk-off home run off Schilling (SD video)", pitcher: "Curt Schilling", throws: "R", game: "2002-08-01 vs ARI", src: "media/vladsr/2002-hr28/" },
+    ],
+  },
 ];
