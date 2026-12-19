@@ -337,10 +337,10 @@ window.PLAYERS = [
       { id: "redsox", name: "Red Sox", years: "2014–19" },
     ],
     gaps: {
-      "dodgers:R": "Searched 2026-12-18: no clean broadcast video found.",
-      "redsox:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
+      { id: "2025-hr12", team: "dodgers", year: 2025, label: "Go-ahead two-run home run", pitcher: "Max Scherzer", throws: "R", game: "2025-08-08 vs TOR", src: "media/betts/2025-hr12/" },
+      { id: "2018-hr9", team: "redsox", year: 2018, label: "First of three home runs", pitcher: "Danny Duffy", throws: "L", game: "2018-05-02 vs KCR", src: "media/betts/2018-hr9/" },
       { id: "2026-hr23", team: "dodgers", year: 2026, label: "Go-ahead home run #23", pitcher: "Matt Wilkinson", throws: "L", game: "2026-09-26 at SFG", src: "media/betts/2026-hr23/" },
       { id: "2019-hr15", team: "redsox", year: 2019, label: "Home run #15", pitcher: "Thomas Eshelman", throws: "R", game: "2019-07-20 at BAL", src: "media/betts/2019-hr15/" },
     ],
@@ -354,9 +354,9 @@ window.PLAYERS = [
       { id: "marlins", name: "Marlins", years: "2010–17" },
     ],
     gaps: {
-      "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
+      { id: "2021-hr1", team: "yankees", year: 2021, label: "471-foot home run", pitcher: "Shawn Armstrong", throws: "R", game: "2021-04-05 vs BAL", src: "media/stanton/2021-hr1/" },
       { id: "2021-hr24", team: "yankees", year: 2021, label: "472-foot home run", pitcher: "Sean Manaea", throws: "L", game: "2021-08-27 at OAK", src: "media/stanton/2021-hr24/" },
       { id: "2015-hr26", team: "marlins", year: 2015, label: "479-foot home run (short clip)", pitcher: "Carlos Martínez", throws: "R", game: "2015-06-23 vs STL", src: "media/stanton/2015-hr26/" },
       { id: "2012-hr18", team: "marlins", year: 2012, label: "Line-drive home run", pitcher: "Cole Hamels", throws: "L", game: "2012-06-30 vs PHI", src: "media/stanton/2012-hr18/" },
