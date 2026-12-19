@@ -465,4 +465,30 @@ window.PLAYERS = [
       { id: "2022-hr21", team: "nationals", year: 2022, label: "Home run off Max Scherzer", pitcher: "Max Scherzer", throws: "R", game: "2022-08-01 vs NYM", src: "media/soto/2022-hr21/" },
     ],
   },
+  {
+    id: "acuna",
+    name: "Ronald Acuña Jr.",
+    bats: "R",
+    teams: [
+      { id: "braves", name: "Braves", years: "2018–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr19", team: "braves", year: 2026, label: "Two-run home run", pitcher: "AJ Blubaugh", throws: "R", game: "2026-09-18 at HOU", src: "media/acuna/2026-hr19/" },
+      { id: "2026-hr11", team: "braves", year: 2026, label: "Home run #11", pitcher: "Cade Gibson", throws: "L", game: "2026-08-06 vs MIA", src: "media/acuna/2026-hr11/" },
+    ],
+  },
+  {
+    id: "witt",
+    name: "Bobby Witt Jr.",
+    bats: "R",
+    teams: [
+      { id: "royals", name: "Royals", years: "2022–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2026-hr5", team: "royals", year: 2026, label: "Inside-the-park home run", pitcher: "Burch Smith", throws: "R", game: "2026-05-09 vs DET", src: "media/witt/2026-hr5/" },
+      { id: "2023-hr3", team: "royals", year: 2023, label: "Solo home run (short clip)", pitcher: "Martín Pérez", throws: "L", game: "2023-04-19 vs TEX", src: "media/witt/2023-hr3/" },
+    ],
+  },
 ];

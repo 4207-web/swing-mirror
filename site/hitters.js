@@ -922,7 +922,7 @@ window.HITTERS = [
   ],
   "why": "2023 unanimous MVP with 41 HR and 73 steals",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "jose-ramirez",
@@ -966,7 +966,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "kyle-schwarber",
