@@ -500,12 +500,12 @@ window.PLAYERS = [
       { id: "braves", name: "Braves", years: "2010–21" },
     ],
     gaps: {
-      "dodgers:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
       { id: "2026-hr14", team: "dodgers", year: 2026, label: "430-foot home run", pitcher: "J.T. Ginn", throws: "R", game: "2026-07-01 at ATH", src: "media/freeman/2026-hr14/" },
       { id: "2015-hr11", team: "braves", year: 2015, label: "Go-ahead solo home run", pitcher: "Andrew Cashner", throws: "R", game: "2015-06-11 vs SDP", src: "media/freeman/2015-hr11/" },
       { id: "2014-hr8", team: "braves", year: 2014, label: "Solo home run to left-center", pitcher: "Jaime García", throws: "L", game: "2014-05-18 at STL", src: "media/freeman/2014-hr8/" },
+      { id: "2026-hr15", team: "dodgers", year: 2026, label: "Home run vs San Diego", pitcher: "Kyle Hart", throws: "L", game: "2026-07-04 vs SDP", src: "media/freeman/2026-hr15/" },
     ],
   },
   {
