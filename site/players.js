@@ -730,7 +730,6 @@ window.PLAYERS = [
       { id: "yankees", name: "Yankees", years: "2025" },
     ],
     gaps: {
-      "cardinals:L": "Searched 2026-12-18: no clean broadcast video found.",
       "yankees:R": "Searched 2026-12-18: no clean broadcast video found.",
       "yankees:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
@@ -738,6 +737,7 @@ window.PLAYERS = [
       { id: "2016-hr19", team: "diamondbacks", year: 2016, label: "Walk-off solo home run", pitcher: "John Gant", throws: "R", game: "2016-08-22 vs ATL", src: "media/goldschmidt/2016-hr19/" },
       { id: "2013-hr5", team: "diamondbacks", year: 2013, label: "Majestic two-run home run", pitcher: "Jorge De La Rosa", throws: "L", game: "2013-04-25 vs COL", src: "media/goldschmidt/2013-hr5/" },
       { id: "2019-hr23", team: "cardinals", year: 2019, label: "Go-ahead three-run home run", pitcher: "Ryan Pressly", throws: "R", game: "2019-07-26 vs HOU", src: "media/goldschmidt/2019-hr23/" },
+      { id: "2022-hr7", team: "cardinals", year: 2022, label: "Home run vs Toronto", pitcher: "Ryan Borucki", throws: "L", game: "2022-05-23 vs TOR", src: "media/goldschmidt/2022-hr7/" },
     ],
   },
   {
