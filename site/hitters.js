@@ -97,7 +97,7 @@ window.HITTERS = [
   ],
   "why": "Steady .290-plus power bat; 1961 Rookie of the Year",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "al-kaline",

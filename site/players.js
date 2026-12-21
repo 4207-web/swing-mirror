@@ -1086,4 +1086,18 @@ window.PLAYERS = [
       { id: "1994-hr8", team: "whitesox", year: 1994, label: "Game-tying home run in the 9th (SD video)", pitcher: "Jay Howell", throws: "R", game: "1994-06-21 vs TEX", src: "media/raines/1994-hr8/" },
     ],
   },
+  {
+    id: "bwilliams",
+    name: "Billy Williams",
+    bats: "L",
+    teams: [
+      { id: "cubs", name: "Cubs", years: "1959–74" },
+    ],
+    gaps: {
+      "cubs:L": "Searched 2026-12-21: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1972-hr21", team: "cubs", year: 1972, label: "Walk-off homer in the 10th (SD video)", pitcher: "Clay Carroll", throws: "R", game: "1972-07-18 vs CIN", src: "media/bwilliams/1972-hr21/" },
+    ],
+  },
 ];
