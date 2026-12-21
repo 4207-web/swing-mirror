@@ -1026,10 +1026,10 @@ window.PLAYERS = [
       { id: "braves", name: "Braves", years: "1993–2012" },
     ],
     gaps: {
-      "braves:L": "Searched 2026-12-21: no clean broadcast video found.",
     },
     clips: [
       { id: "2012-hr14", team: "braves", year: 2012, label: "Two-out walk-off home run", pitcher: "Jonathan Papelbon", throws: "R", game: "2012-09-02 vs PHI", src: "media/chipper/2012-hr14/" },
+      { id: "1999-hr41", team: "braves", year: 1999, label: "Walk-off homer in the 10th", pitcher: "Steve Kline", throws: "L", game: "1999-09-17 vs MON", src: "media/chipper/1999-hr41/" },
     ],
   },
   {
@@ -1044,6 +1044,26 @@ window.PLAYERS = [
     },
     clips: [
       { id: "2009-hr12", team: "astros", year: 2009, label: "300th career home run", pitcher: "Jon Garland", throws: "R", game: "2009-06-13 at ARI", src: "media/berkman/2009-hr12/" },
+    ],
+  },
+  {
+    id: "murray",
+    name: "Eddie Murray",
+    bats: "S",
+    teams: [
+      { id: "orioles", name: "Orioles", years: "1977–88, 1996" },
+      { id: "dodgers", name: "Dodgers", years: "1989–91" },
+      { id: "indians", name: "Indians", years: "1994–96" },
+    ],
+    gaps: {
+      "orioles:L": "Searched 2026-12-21: no clean broadcast video found.",
+      "dodgers:R": "Searched 2026-12-21: no clean broadcast video found.",
+      "dodgers:L": "Searched 2026-12-21: no clean broadcast video found.",
+      "indians:R": "Searched 2026-12-21: no clean broadcast video found.",
+      "indians:L": "Searched 2026-12-21: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1996-hr17", team: "orioles", year: 1996, label: "Home run #496 (SD video)", pitcher: "Jeff D'Amico", throws: "R", game: "1996-08-14 vs MIL", src: "media/murray/1996-hr17/" },
     ],
   },
 ];
