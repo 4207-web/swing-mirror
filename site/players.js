@@ -699,12 +699,12 @@ window.PLAYERS = [
       { id: "dodgers", name: "Dodgers", years: "2015–21" },
     ],
     gaps: {
-      "rangers:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
     clips: [
       { id: "2026-hr1", team: "rangers", year: 2026, label: "First home run of 2026 (short clip)", pitcher: "Aaron Nola", throws: "R", game: "2026-03-28 at PHI", src: "media/seager/2026-hr1/" },
       { id: "2015-hr1", team: "dodgers", year: 2015, label: "First career home run (short clip)", pitcher: "Josh Collmenter", throws: "R", game: "2015-09-12 at ARI", src: "media/seager/2015-hr1/" },
       { id: "2021-hr3", team: "dodgers", year: 2021, label: "Two-run home run", pitcher: "Justus Sheffield", throws: "L", game: "2021-04-19 at SEA", src: "media/seager/2021-hr3/" },
+      { id: "2025-hr2", team: "rangers", year: 2025, label: "Home run at Wrigley", pitcher: "Shota Imanaga", throws: "L", game: "2025-04-09 at CHC", src: "media/seager/2025-hr2/" },
     ],
   },
   {
