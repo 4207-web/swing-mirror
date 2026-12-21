@@ -1066,4 +1066,24 @@ window.PLAYERS = [
       { id: "1996-hr17", team: "orioles", year: 1996, label: "Home run #496 (SD video)", pitcher: "Jeff D'Amico", throws: "R", game: "1996-08-14 vs MIL", src: "media/murray/1996-hr17/" },
     ],
   },
+  {
+    id: "raines",
+    name: "Tim Raines",
+    bats: "S",
+    teams: [
+      { id: "expos", name: "Expos", years: "1979–90, 2001" },
+      { id: "whitesox", name: "White Sox", years: "1991–95" },
+      { id: "yankees", name: "Yankees", years: "1996–98" },
+    ],
+    gaps: {
+      "expos:R": "Searched 2026-12-21: no clean broadcast video found.",
+      "whitesox:L": "Searched 2026-12-21: no clean broadcast video found.",
+      "yankees:R": "Searched 2026-12-21: no clean broadcast video found.",
+      "yankees:L": "Searched 2026-12-21: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "1987-hr1", team: "expos", year: 1987, label: "Season debut homer at Shea (SD video)", pitcher: "Jesse Orosco", throws: "L", game: "1987-05-02 at NYM", src: "media/raines/1987-hr1/" },
+      { id: "1994-hr8", team: "whitesox", year: 1994, label: "Game-tying home run in the 9th (SD video)", pitcher: "Jay Howell", throws: "R", game: "1994-06-21 vs TEX", src: "media/raines/1994-hr8/" },
+    ],
+  },
 ];
