@@ -992,4 +992,58 @@ window.PLAYERS = [
       { id: "1985-hr13", team: "mets", year: 1985, label: "Two-run homer at Riverfront (SD video, short clip)", pitcher: "Jay Tibbs", throws: "R", game: "1985-07-08 at CIN", src: "media/foster/1985-hr13/" },
     ],
   },
+  {
+    id: "raleigh",
+    name: "Cal Raleigh",
+    bats: "S",
+    teams: [
+      { id: "mariners", name: "Mariners", years: "2021–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2025-hr10", team: "mariners", year: 2025, label: "Solo home run (short clip)", pitcher: "Max Meyer", throws: "R", game: "2025-04-27 vs MIA", src: "media/raleigh/2025-hr10/" },
+      { id: "2026-hr10", team: "mariners", year: 2026, label: "Grand slam", pitcher: "Caleb Ferguson", throws: "L", game: "2026-07-20 vs CIN", src: "media/raleigh/2026-hr10/" },
+    ],
+  },
+  {
+    id: "jramirez",
+    name: "José Ramírez",
+    bats: "S",
+    teams: [
+      { id: "guardians", name: "Guardians", years: "2013–" },
+    ],
+    gaps: {},
+    clips: [
+      { id: "2025-hr10", team: "guardians", year: 2025, label: "Solo home run (short clip)", pitcher: "Kyle Hendricks", throws: "R", game: "2025-05-31 vs LAA", src: "media/jramirez/2025-hr10/" },
+      { id: "2019-hr22", team: "guardians", year: 2019, label: "Two-homer, 7-RBI game", pitcher: "Héctor Santiago", throws: "L", game: "2019-09-24 at CHW", src: "media/jramirez/2019-hr22/" },
+    ],
+  },
+  {
+    id: "chipper",
+    name: "Chipper Jones",
+    bats: "S",
+    teams: [
+      { id: "braves", name: "Braves", years: "1993–2012" },
+    ],
+    gaps: {
+      "braves:L": "Searched 2026-12-21: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2012-hr14", team: "braves", year: 2012, label: "Two-out walk-off home run", pitcher: "Jonathan Papelbon", throws: "R", game: "2012-09-02 vs PHI", src: "media/chipper/2012-hr14/" },
+    ],
+  },
+  {
+    id: "berkman",
+    name: "Lance Berkman",
+    bats: "S",
+    teams: [
+      { id: "astros", name: "Astros", years: "1999–2010" },
+    ],
+    gaps: {
+      "astros:L": "Searched 2026-12-21: no clean broadcast video found.",
+    },
+    clips: [
+      { id: "2009-hr12", team: "astros", year: 2009, label: "300th career home run", pitcher: "Jon Garland", throws: "R", game: "2009-06-13 at ARI", src: "media/berkman/2009-hr12/" },
+    ],
+  },
 ];

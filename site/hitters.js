@@ -577,7 +577,7 @@ window.HITTERS = [
   ],
   "why": "2008 batting title; .300/.400/.500 career switch-hitter",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "albert-pujols",
@@ -676,7 +676,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "ryan-howard",
@@ -933,7 +933,7 @@ window.HITTERS = [
   ],
   "why": "Top-three MVP finishes year after year",
   "top10": true,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "vladimir-guerrero-jr",
@@ -988,7 +988,7 @@ window.HITTERS = [
   ],
   "why": "",
   "top10": false,
-  "onSite": false
+  "onSite": true
  },
  {
   "id": "corey-seager",

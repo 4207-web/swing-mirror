@@ -26,8 +26,11 @@
 
   const matches = (p, teamId, hand) => p.clips.filter((c) => c.team === teamId && c.throws === hand);
   const teamOf = (p, id) => p.teams.find((t) => t.id === id) || p.teams[0];
-  const originalSide = (p) => (p.bats === "R" ? "R" : "L");
-  const sideWord = (p, hand) => (hand === p.bats ? "same side" : "opposite side");
+  // Switch hitters ("S") bat from the side opposite the pitcher's hand unless a clip says otherwise (clip.bats).
+  const clipBats = (p, c, hand) => (p.bats !== "S" ? (p.bats === "R" ? "R" : "L") : (c && c.bats) || ((c ? c.throws : hand) === "R" ? "L" : "R"));
+  const originalSide = (p, c = state.clip) => clipBats(p, c, state.hand);
+  const sideWord = (p, hand) => (p.bats === "S" ? `bats ${hand === "R" ? "left" : "right"}` : hand === p.bats ? "same side" : "opposite side");
+  let shownClip = null;
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
   // Point the state at a player, defaulting to their first clip's team and pitcher hand.
@@ -37,7 +40,7 @@
     state.team = first ? first.team : p.teams[0].id;
     state.hand = first ? first.throws : "R";
     state.clip = first || null;
-    state.side = originalSide(p);
+    state.side = originalSide(p, first);
   }
   function chooseTeam(teamId) {
     const p = state.player;
@@ -95,6 +98,9 @@
     const list = matches(p, state.team, state.hand);
     if (!state.clip || !list.includes(state.clip)) state.clip = list[0] || null;
     if (!state.side) state.side = originalSide(p);
+    // A switch hitter changes sides between clips, so start each new clip on the side he really batted.
+    if (p.bats === "S" && state.clip && state.clip !== shownClip) state.side = originalSide(p);
+    shownClip = state.clip;
 
     if (!state.clip) {
       video.pause();
