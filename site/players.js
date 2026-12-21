@@ -551,7 +551,6 @@ window.PLAYERS = [
       { id: "mets", name: "Mets", years: "2019–22" },
     ],
     gaps: {
-      "yankees:L": "Searched 2026-12-18: no clean broadcast video found.",
       "mets:R": "Searched 2026-12-18: no clean broadcast video found.",
       "mets:L": "Searched 2026-12-18: no clean broadcast video found.",
     },
@@ -559,6 +558,8 @@ window.PLAYERS = [
       { id: "2013-hr26", team: "yankees", year: 2013, label: "First-inning solo home run", pitcher: "Erik Johnson", throws: "R", game: "2013-09-04 vs CHW", src: "media/cano/2013-hr26/" },
       { id: "2017-hr22", team: "mariners", year: 2017, label: "300th career home run (short clip)", pitcher: "Keone Kela", throws: "R", game: "2017-09-21 vs TEX", src: "media/cano/2017-hr22/" },
       { id: "2015-hr1", team: "mariners", year: 2015, label: "Towering two-run home run", pitcher: "David Huff", throws: "L", game: "2015-04-14 at LAD", src: "media/cano/2015-hr1/" },
+      { id: "2013-hr8", team: "yankees", year: 2013, label: "Home run off Bédard", pitcher: "Érik Bédard", throws: "L", game: "2013-05-01 vs HOU", src: "media/cano/2013-hr8/" },
+      { id: "2005-hr1", team: "yankees", year: 2005, label: "First career home run", pitcher: "Doug Creek", throws: "L", game: "2005-05-24 vs DET", src: "media/cano/2005-hr1/" },
     ],
   },
   {
@@ -829,7 +830,6 @@ window.PLAYERS = [
       { id: "giants", name: "Giants", years: "2018" },
     ],
     gaps: {
-      "pirates:R": "Searched 2026-12-18: no clean broadcast video found.",
       "phillies:R": "Searched 2026-12-18: no clean broadcast video found.",
       "phillies:L": "Searched 2026-12-18: no clean broadcast video found.",
       "giants:R": "Searched 2026-12-18: no clean broadcast video found.",
@@ -837,6 +837,8 @@ window.PLAYERS = [
     },
     clips: [
       { id: "2013-hr15", team: "pirates", year: 2013, label: "Two-run home run to left", pitcher: "Tyler Lyons", throws: "L", game: "2013-07-30 vs STL", src: "media/mccutchen/2013-hr15/" },
+      { id: "2014-hr14", team: "pirates", year: 2014, label: "Home run at Busch Stadium", pitcher: "Carlos Martínez", throws: "R", game: "2014-07-08 at STL", src: "media/mccutchen/2014-hr14/" },
+      { id: "2013-hr17", team: "pirates", year: 2013, label: "Home run off Wainwright", pitcher: "Adam Wainwright", throws: "R", game: "2013-08-13 at STL", src: "media/mccutchen/2013-hr17/" },
     ],
   },
   {
